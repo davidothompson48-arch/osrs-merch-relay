@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T12:07:53.734795Z",
-  "generated_unix": 1796645273,
+  "generated_at": "2026-12-08T01:50:51.016651Z",
+  "generated_unix": 1796694651,
   "source": "prices.runescape.wiki OSRS RuneLite real-time API",
   "source_policy": "All market and static metadata fields in this file originate only from prices.runescape.wiki.",
   "freshness_policy": "mapping/latest/1h are required; 5m/24h are fail-soft.",
@@ -17,12 +17,12 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 260,
-        "low": 160,
-        "highTime": 1796638350,
-        "lowTime": 1796641511,
-        "highAgeSeconds": 6923,
-        "lowAgeSeconds": 3762
+        "high": 259,
+        "low": 161,
+        "highTime": 1796694011,
+        "lowTime": 1796689395,
+        "highAgeSeconds": 640,
+        "lowAgeSeconds": 5256
       },
       "5m": {
         "avgHighPrice": null,
@@ -31,16 +31,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 260,
-        "avgLowPrice": null,
-        "highPriceVolume": 100,
-        "lowPriceVolume": 0
+        "avgHighPrice": null,
+        "avgLowPrice": 161,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 2877
       },
       "24h": {
-        "avgHighPrice": 287,
-        "avgLowPrice": 181,
-        "highPriceVolume": 848,
-        "lowPriceVolume": 1031
+        "avgHighPrice": 295,
+        "avgLowPrice": 129,
+        "highPriceVolume": 775,
+        "lowPriceVolume": 1297
       }
     },
     {
@@ -52,572 +52,12 @@
       "highalch": null,
       "lowalch": null,
       "current": {
-        "high": 43,
-        "low": 50,
-        "highTime": 1796627822,
-        "lowTime": 1796501533,
-        "highAgeSeconds": 17451,
-        "lowAgeSeconds": 143740
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "24h": {
-        "avgHighPrice": 46,
-        "avgLowPrice": 26,
-        "highPriceVolume": 8,
-        "lowPriceVolume": 4
-      }
-    },
-    {
-      "id": 34772,
-      "name": "Painted shortbow",
-      "members": false,
-      "buyLimit": null,
-      "value": null,
-      "highalch": null,
-      "lowalch": null,
-      "current": {
-        "high": 51,
-        "low": 50,
-        "highTime": 1796644960,
-        "lowTime": 1796367248,
-        "highAgeSeconds": 313,
-        "lowAgeSeconds": 278025
-      },
-      "5m": {
-        "avgHighPrice": 51,
-        "avgLowPrice": null,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": 51,
-        "avgLowPrice": null,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 0
-      },
-      "24h": {
-        "avgHighPrice": 48,
-        "avgLowPrice": null,
-        "highPriceVolume": 9,
-        "lowPriceVolume": 0
-      }
-    },
-    {
-      "id": 34766,
-      "name": "Painted shortsword",
-      "members": false,
-      "buyLimit": null,
-      "value": null,
-      "highalch": null,
-      "lowalch": null,
-      "current": {
-        "high": 5000,
-        "low": 50,
-        "highTime": 1796641205,
-        "lowTime": 1796558485,
-        "highAgeSeconds": 4068,
-        "lowAgeSeconds": 86788
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "24h": {
-        "avgHighPrice": 37167,
-        "avgLowPrice": 50,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 9
-      }
-    },
-    {
-      "id": 5502,
-      "name": "Palm sapling",
-      "members": true,
-      "buyLimit": 200,
-      "value": 1,
-      "highalch": 1,
-      "lowalch": 1,
-      "current": {
-        "high": 15034,
-        "low": 14998,
-        "highTime": 1796645142,
-        "lowTime": 1796645162,
-        "highAgeSeconds": 131,
-        "lowAgeSeconds": 111
-      },
-      "5m": {
-        "avgHighPrice": 15499,
-        "avgLowPrice": 14998,
-        "highPriceVolume": 10,
-        "lowPriceVolume": 26
-      },
-      "1h": {
-        "avgHighPrice": 15142,
-        "avgLowPrice": 14516,
-        "highPriceVolume": 517,
-        "lowPriceVolume": 48
-      },
-      "24h": {
-        "avgHighPrice": 15401,
-        "avgLowPrice": 14891,
-        "highPriceVolume": 17920,
-        "lowPriceVolume": 4033
-      }
-    },
-    {
-      "id": 5289,
-      "name": "Palm tree seed",
-      "members": true,
-      "buyLimit": 200,
-      "value": 254,
-      "highalch": 152,
-      "lowalch": 101,
-      "current": {
-        "high": 13605,
-        "low": 13595,
-        "highTime": 1796643841,
-        "lowTime": 1796645183,
-        "highAgeSeconds": 1432,
-        "lowAgeSeconds": 90
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 13595,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 15
-      },
-      "1h": {
-        "avgHighPrice": 13610,
-        "avgLowPrice": 13583,
-        "highPriceVolume": 200,
-        "lowPriceVolume": 445
-      },
-      "24h": {
-        "avgHighPrice": 14250,
-        "avgLowPrice": 14096,
-        "highPriceVolume": 4066,
-        "lowPriceVolume": 17925
-      }
-    },
-    {
-      "id": 10396,
-      "name": "Pantaloons",
-      "members": true,
-      "buyLimit": 4,
-      "value": 2000,
-      "highalch": 1200,
-      "lowalch": 800,
-      "current": {
-        "high": 2752,
-        "low": 5111,
-        "highTime": 1796598746,
-        "lowTime": 1796645166,
-        "highAgeSeconds": 46527,
-        "lowAgeSeconds": 107
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 5111,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 2
-      },
-      "24h": {
-        "avgHighPrice": 4482,
-        "avgLowPrice": 4655,
-        "highPriceVolume": 4,
-        "lowPriceVolume": 18
-      }
-    },
-    {
-      "id": 5972,
-      "name": "Papaya fruit",
-      "members": true,
-      "buyLimit": 11000,
-      "value": 64,
-      "highalch": 38,
-      "lowalch": 25,
-      "current": {
-        "high": 1528,
-        "low": 1478,
-        "highTime": 1796645154,
-        "lowTime": 1796645169,
-        "highAgeSeconds": 119,
-        "lowAgeSeconds": 104
-      },
-      "5m": {
-        "avgHighPrice": 1505,
-        "avgLowPrice": 1478,
-        "highPriceVolume": 840,
-        "lowPriceVolume": 25
-      },
-      "1h": {
-        "avgHighPrice": 1526,
-        "avgLowPrice": 1480,
-        "highPriceVolume": 5905,
-        "lowPriceVolume": 3143
-      },
-      "24h": {
-        "avgHighPrice": 1674,
-        "avgLowPrice": 1633,
-        "highPriceVolume": 174200,
-        "lowPriceVolume": 157210
-      }
-    },
-    {
-      "id": 5501,
-      "name": "Papaya sapling",
-      "members": true,
-      "buyLimit": 200,
-      "value": 1,
-      "highalch": 1,
-      "lowalch": 1,
-      "current": {
-        "high": 1915,
-        "low": 1725,
-        "highTime": 1796645168,
-        "lowTime": 1796644825,
-        "highAgeSeconds": 105,
-        "lowAgeSeconds": 448
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 1724,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 16
-      },
-      "1h": {
-        "avgHighPrice": 1905,
-        "avgLowPrice": 1867,
-        "highPriceVolume": 1009,
-        "lowPriceVolume": 212
-      },
-      "24h": {
-        "avgHighPrice": 1940,
-        "avgLowPrice": 1847,
-        "highPriceVolume": 17985,
-        "lowPriceVolume": 5323
-      }
-    },
-    {
-      "id": 5288,
-      "name": "Papaya tree seed",
-      "members": true,
-      "buyLimit": 200,
-      "value": 115,
-      "highalch": 69,
-      "lowalch": 46,
-      "current": {
-        "high": 1186,
-        "low": 1029,
-        "highTime": 1796644160,
-        "lowTime": 1796645148,
-        "highAgeSeconds": 1113,
-        "lowAgeSeconds": 125
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 1029,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 65
-      },
-      "1h": {
-        "avgHighPrice": 888,
-        "avgLowPrice": 930,
-        "highPriceVolume": 96,
-        "lowPriceVolume": 616
-      },
-      "24h": {
-        "avgHighPrice": 1004,
-        "avgLowPrice": 977,
-        "highPriceVolume": 5128,
-        "lowPriceVolume": 13938
-      }
-    },
-    {
-      "id": 970,
-      "name": "Papyrus",
-      "members": true,
-      "buyLimit": 13000,
-      "value": 10,
-      "highalch": 6,
-      "lowalch": 4,
-      "current": {
-        "high": 55,
-        "low": 38,
-        "highTime": 1796644879,
-        "lowTime": 1796642820,
-        "highAgeSeconds": 394,
-        "lowAgeSeconds": 2453
-      },
-      "5m": {
-        "avgHighPrice": 55,
-        "avgLowPrice": null,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": 55,
-        "avgLowPrice": 38,
-        "highPriceVolume": 86,
-        "lowPriceVolume": 4
-      },
-      "24h": {
-        "avgHighPrice": 60,
-        "avgLowPrice": 40,
-        "highPriceVolume": 4349,
-        "lowPriceVolume": 114
-      }
-    },
-    {
-      "id": 12399,
-      "name": "Partyhat & specs",
-      "members": true,
-      "buyLimit": 4,
-      "value": 1800,
-      "highalch": 1080,
-      "lowalch": 720,
-      "current": {
-        "high": 505015,
-        "low": 500407,
-        "highTime": 1796643059,
-        "lowTime": 1796643157,
-        "highAgeSeconds": 2214,
-        "lowAgeSeconds": 2116
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "24h": {
-        "avgHighPrice": 517100,
-        "avgLowPrice": 437317,
-        "highPriceVolume": 43,
-        "lowPriceVolume": 18
-      }
-    },
-    {
-      "id": 13173,
-      "name": "Partyhat set",
-      "members": false,
-      "buyLimit": 5,
-      "value": 10,
-      "highalch": 6,
-      "lowalch": 4,
-      "current": {
-        "high": 83196,
-        "low": 77463,
-        "highTime": 1796644981,
-        "lowTime": 1796635224,
-        "highAgeSeconds": 292,
-        "lowAgeSeconds": 10049
-      },
-      "5m": {
-        "avgHighPrice": 83196,
-        "avgLowPrice": null,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": 83196,
-        "avgLowPrice": null,
-        "highPriceVolume": 11,
-        "lowPriceVolume": 0
-      },
-      "24h": {
-        "avgHighPrice": 81864,
-        "avgLowPrice": 78598,
-        "highPriceVolume": 434,
-        "lowPriceVolume": 95
-      }
-    },
-    {
-      "id": 1953,
-      "name": "Pastry dough",
-      "members": false,
-      "buyLimit": 13000,
-      "value": 1,
-      "highalch": 1,
-      "lowalch": 1,
-      "current": {
-        "high": 198,
-        "low": 183,
-        "highTime": 1796643412,
-        "lowTime": 1796644399,
-        "highAgeSeconds": 1861,
-        "lowAgeSeconds": 874
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": 198,
-        "avgLowPrice": 192,
-        "highPriceVolume": 191,
-        "lowPriceVolume": 1939
-      },
-      "24h": {
-        "avgHighPrice": 189,
-        "avgLowPrice": 178,
-        "highPriceVolume": 64350,
-        "lowPriceVolume": 22925
-      }
-    },
-    {
-      "id": 6697,
-      "name": "Pat of butter",
-      "members": true,
-      "buyLimit": 11000,
-      "value": 4,
-      "highalch": 2,
-      "lowalch": 1,
-      "current": {
-        "high": 49,
-        "low": 48,
-        "highTime": 1796637480,
-        "lowTime": 1796635271,
-        "highAgeSeconds": 7793,
-        "lowAgeSeconds": 10002
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "24h": {
-        "avgHighPrice": 43,
-        "avgLowPrice": 44,
-        "highPriceVolume": 10045,
-        "lowPriceVolume": 7794
-      }
-    },
-    {
-      "id": 20226,
-      "name": "Peaceful blessing",
-      "members": true,
-      "buyLimit": 5,
-      "value": 80,
-      "highalch": 48,
-      "lowalch": 32,
-      "current": {
-        "high": 1,
-        "low": 6,
-        "highTime": 1796644749,
-        "lowTime": 1796638417,
-        "highAgeSeconds": 524,
-        "lowAgeSeconds": 6856
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": 748,
-        "avgLowPrice": 448,
-        "highPriceVolume": 14,
-        "lowPriceVolume": 63
-      },
-      "24h": {
-        "avgHighPrice": 2549,
-        "avgLowPrice": 2057,
-        "highPriceVolume": 324,
-        "lowPriceVolume": 228
-      }
-    },
-    {
-      "id": 46,
-      "name": "Pearl bolt tips",
-      "members": true,
-      "buyLimit": 11000,
-      "value": 12,
-      "highalch": 7,
-      "lowalch": 4,
-      "current": {
-        "high": 7,
-        "low": 6,
-        "highTime": 1796644331,
-        "lowTime": 1796644090,
-        "highAgeSeconds": 942,
-        "lowAgeSeconds": 1183
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 6,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 2904
-      },
-      "24h": {
-        "avgHighPrice": 6,
-        "avgLowPrice": 6,
-        "highPriceVolume": 97664,
-        "lowPriceVolume": 133490
-      }
-    },
-    {
-      "id": 880,
-      "name": "Pearl bolts",
-      "members": true,
-      "buyLimit": 11000,
-      "value": 13,
-      "highalch": 7,
-      "lowalch": 5,
-      "current": {
-        "high": 41,
-        "low": 30,
-        "highTime": 1796637523,
-        "lowTime": 1796644351,
-        "highAgeSeconds": 7750,
-        "lowAgeSeconds": 922
+        "high": 349,
+        "low": 63,
+        "highTime": 1796690636,
+        "lowTime": 1796690724,
+        "highAgeSeconds": 4015,
+        "lowAgeSeconds": 3927
       },
       "5m": {
         "avgHighPrice": null,
@@ -633,9 +73,569 @@
       },
       "24h": {
         "avgHighPrice": 39,
-        "avgLowPrice": 32,
-        "highPriceVolume": 149489,
-        "lowPriceVolume": 19994
+        "avgLowPrice": null,
+        "highPriceVolume": 6,
+        "lowPriceVolume": 0
+      }
+    },
+    {
+      "id": 34772,
+      "name": "Painted shortbow",
+      "members": false,
+      "buyLimit": null,
+      "value": null,
+      "highalch": null,
+      "lowalch": null,
+      "current": {
+        "high": 380,
+        "low": 50,
+        "highTime": 1796681709,
+        "lowTime": 1796367248,
+        "highAgeSeconds": 12942,
+        "lowAgeSeconds": 327403
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "24h": {
+        "avgHighPrice": 46,
+        "avgLowPrice": null,
+        "highPriceVolume": 14,
+        "lowPriceVolume": 0
+      }
+    },
+    {
+      "id": 34766,
+      "name": "Painted shortsword",
+      "members": false,
+      "buyLimit": null,
+      "value": null,
+      "highalch": null,
+      "lowalch": null,
+      "current": {
+        "high": 51,
+        "low": 50,
+        "highTime": 1796683816,
+        "lowTime": 1796682754,
+        "highAgeSeconds": 10835,
+        "lowAgeSeconds": 11897
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "24h": {
+        "avgHighPrice": 30000,
+        "avgLowPrice": 50,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 14
+      }
+    },
+    {
+      "id": 5502,
+      "name": "Palm sapling",
+      "members": true,
+      "buyLimit": 200,
+      "value": 1,
+      "highalch": 1,
+      "lowalch": 1,
+      "current": {
+        "high": 15214,
+        "low": 15093,
+        "highTime": 1796694525,
+        "lowTime": 1796694279,
+        "highAgeSeconds": 126,
+        "lowAgeSeconds": 372
+      },
+      "5m": {
+        "avgHighPrice": 15179,
+        "avgLowPrice": null,
+        "highPriceVolume": 248,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": 15093,
+        "avgLowPrice": 15114,
+        "highPriceVolume": 577,
+        "lowPriceVolume": 112
+      },
+      "24h": {
+        "avgHighPrice": 15264,
+        "avgLowPrice": 14819,
+        "highPriceVolume": 19965,
+        "lowPriceVolume": 5634
+      }
+    },
+    {
+      "id": 5289,
+      "name": "Palm tree seed",
+      "members": true,
+      "buyLimit": 200,
+      "value": 254,
+      "highalch": 152,
+      "lowalch": 101,
+      "current": {
+        "high": 14500,
+        "low": 13405,
+        "highTime": 1796693459,
+        "lowTime": 1796694577,
+        "highAgeSeconds": 1192,
+        "lowAgeSeconds": 74
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": 13405,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 24
+      },
+      "1h": {
+        "avgHighPrice": 13760,
+        "avgLowPrice": 13439,
+        "highPriceVolume": 4,
+        "lowPriceVolume": 960
+      },
+      "24h": {
+        "avgHighPrice": 13724,
+        "avgLowPrice": 13642,
+        "highPriceVolume": 3952,
+        "lowPriceVolume": 17964
+      }
+    },
+    {
+      "id": 10396,
+      "name": "Pantaloons",
+      "members": true,
+      "buyLimit": 4,
+      "value": 2000,
+      "highalch": 1200,
+      "lowalch": 800,
+      "current": {
+        "high": 5555,
+        "low": 5111,
+        "highTime": 1796674846,
+        "lowTime": 1796686024,
+        "highAgeSeconds": 19805,
+        "lowAgeSeconds": 8627
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": null,
+        "avgLowPrice": 5111,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 3
+      },
+      "24h": {
+        "avgHighPrice": 3597,
+        "avgLowPrice": 4408,
+        "highPriceVolume": 3,
+        "lowPriceVolume": 24
+      }
+    },
+    {
+      "id": 5972,
+      "name": "Papaya fruit",
+      "members": true,
+      "buyLimit": 11000,
+      "value": 64,
+      "highalch": 38,
+      "lowalch": 25,
+      "current": {
+        "high": 1600,
+        "low": 1560,
+        "highTime": 1796694575,
+        "lowTime": 1796694574,
+        "highAgeSeconds": 76,
+        "lowAgeSeconds": 77
+      },
+      "5m": {
+        "avgHighPrice": 1600,
+        "avgLowPrice": 1554,
+        "highPriceVolume": 3027,
+        "lowPriceVolume": 202
+      },
+      "1h": {
+        "avgHighPrice": 1571,
+        "avgLowPrice": 1534,
+        "highPriceVolume": 5050,
+        "lowPriceVolume": 4847
+      },
+      "24h": {
+        "avgHighPrice": 1570,
+        "avgLowPrice": 1526,
+        "highPriceVolume": 178860,
+        "lowPriceVolume": 138377
+      }
+    },
+    {
+      "id": 5501,
+      "name": "Papaya sapling",
+      "members": true,
+      "buyLimit": 200,
+      "value": 1,
+      "highalch": 1,
+      "lowalch": 1,
+      "current": {
+        "high": 1994,
+        "low": 1861,
+        "highTime": 1796694532,
+        "lowTime": 1796694442,
+        "highAgeSeconds": 119,
+        "lowAgeSeconds": 209
+      },
+      "5m": {
+        "avgHighPrice": 1994,
+        "avgLowPrice": 1861,
+        "highPriceVolume": 134,
+        "lowPriceVolume": 4
+      },
+      "1h": {
+        "avgHighPrice": 1881,
+        "avgLowPrice": 1531,
+        "highPriceVolume": 524,
+        "lowPriceVolume": 196
+      },
+      "24h": {
+        "avgHighPrice": 1867,
+        "avgLowPrice": 1637,
+        "highPriceVolume": 19101,
+        "lowPriceVolume": 6399
+      }
+    },
+    {
+      "id": 5288,
+      "name": "Papaya tree seed",
+      "members": true,
+      "buyLimit": 200,
+      "value": 115,
+      "highalch": 69,
+      "lowalch": 46,
+      "current": {
+        "high": 961,
+        "low": 958,
+        "highTime": 1796694008,
+        "lowTime": 1796694504,
+        "highAgeSeconds": 643,
+        "lowAgeSeconds": 147
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": 958,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 13
+      },
+      "1h": {
+        "avgHighPrice": 909,
+        "avgLowPrice": 835,
+        "highPriceVolume": 468,
+        "lowPriceVolume": 292
+      },
+      "24h": {
+        "avgHighPrice": 1003,
+        "avgLowPrice": 973,
+        "highPriceVolume": 4336,
+        "lowPriceVolume": 16626
+      }
+    },
+    {
+      "id": 970,
+      "name": "Papyrus",
+      "members": true,
+      "buyLimit": 13000,
+      "value": 10,
+      "highalch": 6,
+      "lowalch": 4,
+      "current": {
+        "high": 60,
+        "low": 50,
+        "highTime": 1796694577,
+        "lowTime": 1796691376,
+        "highAgeSeconds": 74,
+        "lowAgeSeconds": 3275
+      },
+      "5m": {
+        "avgHighPrice": 60,
+        "avgLowPrice": null,
+        "highPriceVolume": 41,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": 60,
+        "avgLowPrice": 53,
+        "highPriceVolume": 122,
+        "lowPriceVolume": 5
+      },
+      "24h": {
+        "avgHighPrice": 47,
+        "avgLowPrice": 33,
+        "highPriceVolume": 5953,
+        "lowPriceVolume": 622
+      }
+    },
+    {
+      "id": 12399,
+      "name": "Partyhat & specs",
+      "members": true,
+      "buyLimit": 4,
+      "value": 1800,
+      "highalch": 1080,
+      "lowalch": 720,
+      "current": {
+        "high": 505334,
+        "low": 461000,
+        "highTime": 1796690499,
+        "lowTime": 1796694513,
+        "highAgeSeconds": 4152,
+        "lowAgeSeconds": 138
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": 461000,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 1
+      },
+      "1h": {
+        "avgHighPrice": 498145,
+        "avgLowPrice": 460682,
+        "highPriceVolume": 4,
+        "lowPriceVolume": 3
+      },
+      "24h": {
+        "avgHighPrice": 485591,
+        "avgLowPrice": 431186,
+        "highPriceVolume": 58,
+        "lowPriceVolume": 19
+      }
+    },
+    {
+      "id": 13173,
+      "name": "Partyhat set",
+      "members": false,
+      "buyLimit": 5,
+      "value": 10,
+      "highalch": 6,
+      "lowalch": 4,
+      "current": {
+        "high": 79037,
+        "low": 70000,
+        "highTime": 1796694417,
+        "lowTime": 1796687370,
+        "highAgeSeconds": 234,
+        "lowAgeSeconds": 7281
+      },
+      "5m": {
+        "avgHighPrice": 79037,
+        "avgLowPrice": null,
+        "highPriceVolume": 5,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": 72971,
+        "avgLowPrice": 74565,
+        "highPriceVolume": 39,
+        "lowPriceVolume": 30
+      },
+      "24h": {
+        "avgHighPrice": 81941,
+        "avgLowPrice": 71210,
+        "highPriceVolume": 501,
+        "lowPriceVolume": 152
+      }
+    },
+    {
+      "id": 1953,
+      "name": "Pastry dough",
+      "members": false,
+      "buyLimit": 13000,
+      "value": 1,
+      "highalch": 1,
+      "lowalch": 1,
+      "current": {
+        "high": 174,
+        "low": 170,
+        "highTime": 1796694464,
+        "lowTime": 1796693711,
+        "highAgeSeconds": 187,
+        "lowAgeSeconds": 940
+      },
+      "5m": {
+        "avgHighPrice": 174,
+        "avgLowPrice": null,
+        "highPriceVolume": 500,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": 183,
+        "avgLowPrice": 175,
+        "highPriceVolume": 1094,
+        "lowPriceVolume": 348
+      },
+      "24h": {
+        "avgHighPrice": 194,
+        "avgLowPrice": 175,
+        "highPriceVolume": 42504,
+        "lowPriceVolume": 82615
+      }
+    },
+    {
+      "id": 6697,
+      "name": "Pat of butter",
+      "members": true,
+      "buyLimit": 11000,
+      "value": 4,
+      "highalch": 2,
+      "lowalch": 1,
+      "current": {
+        "high": 30,
+        "low": 20,
+        "highTime": 1796693231,
+        "lowTime": 1796692187,
+        "highAgeSeconds": 1420,
+        "lowAgeSeconds": 2464
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "24h": {
+        "avgHighPrice": 40,
+        "avgLowPrice": 47,
+        "highPriceVolume": 17439,
+        "lowPriceVolume": 549
+      }
+    },
+    {
+      "id": 20226,
+      "name": "Peaceful blessing",
+      "members": true,
+      "buyLimit": 5,
+      "value": 80,
+      "highalch": 48,
+      "lowalch": 32,
+      "current": {
+        "high": 1544,
+        "low": 2084,
+        "highTime": 1796694407,
+        "lowTime": 1796693769,
+        "highAgeSeconds": 244,
+        "lowAgeSeconds": 882
+      },
+      "5m": {
+        "avgHighPrice": 1644,
+        "avgLowPrice": null,
+        "highPriceVolume": 2,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": 3916,
+        "avgLowPrice": 2013,
+        "highPriceVolume": 6,
+        "lowPriceVolume": 18
+      },
+      "24h": {
+        "avgHighPrice": 3138,
+        "avgLowPrice": 2035,
+        "highPriceVolume": 292,
+        "lowPriceVolume": 370
+      }
+    },
+    {
+      "id": 46,
+      "name": "Pearl bolt tips",
+      "members": true,
+      "buyLimit": 11000,
+      "value": 12,
+      "highalch": 7,
+      "lowalch": 4,
+      "current": {
+        "high": 5,
+        "low": 2,
+        "highTime": 1796694058,
+        "lowTime": 1796693576,
+        "highAgeSeconds": 593,
+        "lowAgeSeconds": 1075
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": 7,
+        "avgLowPrice": 6,
+        "highPriceVolume": 400,
+        "lowPriceVolume": 11208
+      },
+      "24h": {
+        "avgHighPrice": 6,
+        "avgLowPrice": 6,
+        "highPriceVolume": 73983,
+        "lowPriceVolume": 160291
+      }
+    },
+    {
+      "id": 880,
+      "name": "Pearl bolts",
+      "members": true,
+      "buyLimit": 11000,
+      "value": 13,
+      "highalch": 7,
+      "lowalch": 5,
+      "current": {
+        "high": 34,
+        "low": 30,
+        "highTime": 1796694593,
+        "lowTime": 1796686385,
+        "highAgeSeconds": 58,
+        "lowAgeSeconds": 8266
+      },
+      "5m": {
+        "avgHighPrice": 34,
+        "avgLowPrice": null,
+        "highPriceVolume": 2000,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": 34,
+        "avgLowPrice": 30,
+        "highPriceVolume": 3000,
+        "lowPriceVolume": 3262
+      },
+      "24h": {
+        "avgHighPrice": 36,
+        "avgLowPrice": 30,
+        "highPriceVolume": 91920,
+        "lowPriceVolume": 36864
       }
     },
     {
@@ -650,9 +650,9 @@
         "high": 8,
         "low": 6,
         "highTime": 1796622760,
-        "lowTime": 1796639223,
-        "highAgeSeconds": 22513,
-        "lowAgeSeconds": 6050
+        "lowTime": 1796694188,
+        "highAgeSeconds": 71891,
+        "lowAgeSeconds": 463
       },
       "5m": {
         "avgHighPrice": null,
@@ -664,13 +664,13 @@
         "avgHighPrice": null,
         "avgLowPrice": 6,
         "highPriceVolume": 0,
-        "lowPriceVolume": 11400
+        "lowPriceVolume": 2150
       },
       "24h": {
-        "avgHighPrice": 8,
-        "avgLowPrice": 7,
-        "highPriceVolume": 1478,
-        "lowPriceVolume": 112971
+        "avgHighPrice": 4,
+        "avgLowPrice": 6,
+        "highPriceVolume": 25319,
+        "lowPriceVolume": 78864
       }
     },
     {
@@ -683,11 +683,11 @@
       "lowalch": 260,
       "current": {
         "high": 2005,
-        "low": 1502,
-        "highTime": 1796615493,
-        "lowTime": 1796619667,
-        "highAgeSeconds": 29780,
-        "lowAgeSeconds": 25606
+        "low": 1501,
+        "highTime": 1796657870,
+        "lowTime": 1796667289,
+        "highAgeSeconds": 36781,
+        "lowAgeSeconds": 27362
       },
       "5m": {
         "avgHighPrice": null,
@@ -702,10 +702,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 2337,
-        "avgLowPrice": 1500,
-        "highPriceVolume": 5,
-        "lowPriceVolume": 368
+        "avgHighPrice": 1527,
+        "avgLowPrice": 1501,
+        "highPriceVolume": 51,
+        "lowPriceVolume": 350
       }
     },
     {
@@ -717,12 +717,12 @@
       "highalch": 408,
       "lowalch": 272,
       "current": {
-        "high": 2700,
+        "high": 1149,
         "low": 600,
-        "highTime": 1796644358,
+        "highTime": 1796688289,
         "lowTime": 1796639710,
-        "highAgeSeconds": 915,
-        "lowAgeSeconds": 5563
+        "highAgeSeconds": 6362,
+        "lowAgeSeconds": 54941
       },
       "5m": {
         "avgHighPrice": null,
@@ -732,15 +732,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": 600,
+        "avgLowPrice": null,
         "highPriceVolume": 0,
-        "lowPriceVolume": 328
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 2501,
-        "avgLowPrice": 1863,
-        "highPriceVolume": 1339,
-        "lowPriceVolume": 571
+        "avgHighPrice": 3542,
+        "avgLowPrice": 1894,
+        "highPriceVolume": 355,
+        "lowPriceVolume": 298
       }
     },
     {
@@ -752,30 +752,30 @@
       "highalch": 45000,
       "lowalch": 30000,
       "current": {
-        "high": 35853569,
-        "low": 35512389,
-        "highTime": 1796644447,
-        "lowTime": 1796644500,
-        "highAgeSeconds": 826,
-        "lowAgeSeconds": 773
+        "high": 35676651,
+        "low": 35386483,
+        "highTime": 1796694433,
+        "lowTime": 1796694556,
+        "highAgeSeconds": 218,
+        "lowAgeSeconds": 95
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 35676651,
+        "avgLowPrice": 35386483,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 1
       },
       "1h": {
-        "avgHighPrice": 35682191,
-        "avgLowPrice": 34895566,
-        "highPriceVolume": 4,
-        "lowPriceVolume": 5
+        "avgHighPrice": 35827225,
+        "avgLowPrice": 35197019,
+        "highPriceVolume": 19,
+        "lowPriceVolume": 16
       },
       "24h": {
-        "avgHighPrice": 35835286,
-        "avgLowPrice": 35100624,
-        "highPriceVolume": 306,
-        "lowPriceVolume": 262
+        "avgHighPrice": 35354265,
+        "avgLowPrice": 34731672,
+        "highPriceVolume": 324,
+        "lowPriceVolume": 295
       }
     },
     {
@@ -787,30 +787,30 @@
       "highalch": 27000,
       "lowalch": 18000,
       "current": {
-        "high": 66000,
-        "low": 63051,
-        "highTime": 1796632016,
-        "lowTime": 1796641174,
-        "highAgeSeconds": 13257,
-        "lowAgeSeconds": 4099
+        "high": 74410,
+        "low": 60053,
+        "highTime": 1796692985,
+        "lowTime": 1796694392,
+        "highAgeSeconds": 1666,
+        "lowAgeSeconds": 259
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 60053,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 1
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 61552,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 2
+        "avgHighPrice": 71610,
+        "avgLowPrice": 63053,
+        "highPriceVolume": 3,
+        "lowPriceVolume": 9
       },
       "24h": {
-        "avgHighPrice": 66431,
-        "avgLowPrice": 60613,
-        "highPriceVolume": 104,
-        "lowPriceVolume": 89
+        "avgHighPrice": 61373,
+        "avgLowPrice": 58947,
+        "highPriceVolume": 42,
+        "lowPriceVolume": 99
       }
     },
     {
@@ -822,12 +822,12 @@
       "highalch": 720,
       "lowalch": 480,
       "current": {
-        "high": 27000,
-        "low": 25000,
-        "highTime": 1796637453,
-        "lowTime": 1796637394,
-        "highAgeSeconds": 7820,
-        "lowAgeSeconds": 7879
+        "high": 22864,
+        "low": 22222,
+        "highTime": 1796661617,
+        "lowTime": 1796692599,
+        "highAgeSeconds": 33034,
+        "lowAgeSeconds": 2052
       },
       "5m": {
         "avgHighPrice": null,
@@ -837,15 +837,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 25000,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 4
       },
       "24h": {
-        "avgHighPrice": 23675,
-        "avgLowPrice": 23120,
-        "highPriceVolume": 19,
-        "lowPriceVolume": 26
+        "avgHighPrice": 25779,
+        "avgLowPrice": 23809,
+        "highPriceVolume": 13,
+        "lowPriceVolume": 28
       }
     },
     {
@@ -859,10 +859,10 @@
       "current": {
         "high": 27132,
         "low": 25500,
-        "highTime": 1796644939,
-        "lowTime": 1796643566,
-        "highAgeSeconds": 334,
-        "lowAgeSeconds": 1707
+        "highTime": 1796694401,
+        "lowTime": 1796693787,
+        "highAgeSeconds": 250,
+        "lowAgeSeconds": 864
       },
       "5m": {
         "avgHighPrice": 27132,
@@ -871,16 +871,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 26888,
+        "avgHighPrice": 26621,
         "avgLowPrice": 25500,
         "highPriceVolume": 3,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 4
       },
       "24h": {
-        "avgHighPrice": 30705,
-        "avgLowPrice": 25838,
-        "highPriceVolume": 129,
-        "lowPriceVolume": 114
+        "avgHighPrice": 29648,
+        "avgLowPrice": 25559,
+        "highPriceVolume": 108,
+        "lowPriceVolume": 209
       }
     },
     {
@@ -892,30 +892,30 @@
       "highalch": 6,
       "lowalch": 4,
       "current": {
-        "high": 379,
-        "low": 367,
-        "highTime": 1796644931,
-        "lowTime": 1796644045,
-        "highAgeSeconds": 342,
-        "lowAgeSeconds": 1228
+        "high": 562,
+        "low": 391,
+        "highTime": 1796694339,
+        "lowTime": 1796694475,
+        "highAgeSeconds": 312,
+        "lowAgeSeconds": 176
       },
       "5m": {
-        "avgHighPrice": 379,
-        "avgLowPrice": null,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 0
+        "avgHighPrice": 562,
+        "avgLowPrice": 394,
+        "highPriceVolume": 10,
+        "lowPriceVolume": 9
       },
       "1h": {
-        "avgHighPrice": 379,
-        "avgLowPrice": 367,
-        "highPriceVolume": 122,
-        "lowPriceVolume": 82
+        "avgHighPrice": 554,
+        "avgLowPrice": 410,
+        "highPriceVolume": 396,
+        "lowPriceVolume": 350
       },
       "24h": {
-        "avgHighPrice": 676,
-        "avgLowPrice": 507,
-        "highPriceVolume": 3898,
-        "lowPriceVolume": 5582
+        "avgHighPrice": 456,
+        "avgLowPrice": 385,
+        "highPriceVolume": 5017,
+        "lowPriceVolume": 5164
       }
     },
     {
@@ -927,30 +927,30 @@
       "highalch": 2,
       "lowalch": 1,
       "current": {
-        "high": 308,
-        "low": 300,
-        "highTime": 1796645168,
-        "lowTime": 1796642541,
-        "highAgeSeconds": 105,
-        "lowAgeSeconds": 2732
+        "high": 1999,
+        "low": 990,
+        "highTime": 1796694515,
+        "lowTime": 1796694450,
+        "highAgeSeconds": 136,
+        "lowAgeSeconds": 201
       },
       "5m": {
-        "avgHighPrice": 308,
-        "avgLowPrice": null,
-        "highPriceVolume": 6,
-        "lowPriceVolume": 0
+        "avgHighPrice": 1999,
+        "avgLowPrice": 990,
+        "highPriceVolume": 5,
+        "lowPriceVolume": 1
       },
       "1h": {
-        "avgHighPrice": 308,
-        "avgLowPrice": 300,
-        "highPriceVolume": 97,
-        "lowPriceVolume": 27
+        "avgHighPrice": 802,
+        "avgLowPrice": 285,
+        "highPriceVolume": 103,
+        "lowPriceVolume": 109
       },
       "24h": {
-        "avgHighPrice": 309,
-        "avgLowPrice": 278,
-        "highPriceVolume": 1889,
-        "lowPriceVolume": 826
+        "avgHighPrice": 325,
+        "avgLowPrice": 240,
+        "highPriceVolume": 1720,
+        "lowPriceVolume": 791
       }
     },
     {
@@ -962,30 +962,30 @@
       "highalch": 50000,
       "lowalch": 33333,
       "current": {
-        "high": 8501673,
-        "low": 8370000,
-        "highTime": 1796644826,
-        "lowTime": 1796643773,
-        "highAgeSeconds": 447,
-        "lowAgeSeconds": 1500
+        "high": 8404981,
+        "low": 8198402,
+        "highTime": 1796693918,
+        "lowTime": 1796694530,
+        "highAgeSeconds": 733,
+        "lowAgeSeconds": 121
       },
       "5m": {
-        "avgHighPrice": 8501673,
-        "avgLowPrice": null,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 0
+        "avgHighPrice": null,
+        "avgLowPrice": 8198402,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 1
       },
       "1h": {
-        "avgHighPrice": 8382368,
-        "avgLowPrice": 8221930,
-        "highPriceVolume": 3,
-        "lowPriceVolume": 2
+        "avgHighPrice": 8415214,
+        "avgLowPrice": 8198487,
+        "highPriceVolume": 8,
+        "lowPriceVolume": 8
       },
       "24h": {
-        "avgHighPrice": 8711097,
-        "avgLowPrice": 8483514,
-        "highPriceVolume": 184,
-        "lowPriceVolume": 138
+        "avgHighPrice": 8675814,
+        "avgLowPrice": 8468343,
+        "highPriceVolume": 212,
+        "lowPriceVolume": 135
       }
     },
     {
@@ -997,30 +997,30 @@
       "highalch": 2430,
       "lowalch": 1620,
       "current": {
-        "high": 2169,
-        "low": 2082,
-        "highTime": 1796644682,
-        "lowTime": 1796643916,
-        "highAgeSeconds": 591,
-        "lowAgeSeconds": 1357
+        "high": 2148,
+        "low": 2147,
+        "highTime": 1796694273,
+        "lowTime": 1796694517,
+        "highAgeSeconds": 378,
+        "lowAgeSeconds": 134
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 2147,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 4
       },
       "1h": {
-        "avgHighPrice": 2152,
-        "avgLowPrice": 2082,
-        "highPriceVolume": 1178,
-        "lowPriceVolume": 1247
+        "avgHighPrice": 2110,
+        "avgLowPrice": 2075,
+        "highPriceVolume": 1545,
+        "lowPriceVolume": 1232
       },
       "24h": {
-        "avgHighPrice": 2158,
-        "avgLowPrice": 2076,
-        "highPriceVolume": 66675,
-        "lowPriceVolume": 33793
+        "avgHighPrice": 2181,
+        "avgLowPrice": 1951,
+        "highPriceVolume": 65647,
+        "lowPriceVolume": 114403
       }
     },
     {
@@ -1033,11 +1033,11 @@
       "lowalch": 1,
       "current": {
         "high": 3233,
-        "low": 3394,
-        "highTime": 1796631080,
-        "lowTime": 1796634758,
-        "highAgeSeconds": 14193,
-        "lowAgeSeconds": 10515
+        "low": 5353,
+        "highTime": 1796664488,
+        "lowTime": 1796690155,
+        "highAgeSeconds": 30163,
+        "lowAgeSeconds": 4496
       },
       "5m": {
         "avgHighPrice": null,
@@ -1052,10 +1052,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 3953,
-        "avgLowPrice": 2582,
-        "highPriceVolume": 784,
-        "lowPriceVolume": 379
+        "avgHighPrice": 2947,
+        "avgLowPrice": 2265,
+        "highPriceVolume": 1473,
+        "lowPriceVolume": 335
       }
     },
     {
@@ -1067,30 +1067,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 30,
-        "low": 29,
-        "highTime": 1796644880,
-        "lowTime": 1796644700,
-        "highAgeSeconds": 393,
-        "lowAgeSeconds": 573
+        "high": 27,
+        "low": 15,
+        "highTime": 1796694442,
+        "lowTime": 1796694489,
+        "highAgeSeconds": 209,
+        "lowAgeSeconds": 162
       },
       "5m": {
-        "avgHighPrice": 30,
-        "avgLowPrice": null,
-        "highPriceVolume": 57,
-        "lowPriceVolume": 0
+        "avgHighPrice": 27,
+        "avgLowPrice": 17,
+        "highPriceVolume": 500,
+        "lowPriceVolume": 928
       },
       "1h": {
-        "avgHighPrice": 30,
-        "avgLowPrice": 29,
-        "highPriceVolume": 11678,
-        "lowPriceVolume": 280
+        "avgHighPrice": 24,
+        "avgLowPrice": 21,
+        "highPriceVolume": 6847,
+        "lowPriceVolume": 330
       },
       "24h": {
-        "avgHighPrice": 28,
-        "avgLowPrice": 27,
-        "highPriceVolume": 250859,
-        "lowPriceVolume": 27539
+        "avgHighPrice": 27,
+        "avgLowPrice": 25,
+        "highPriceVolume": 270253,
+        "lowPriceVolume": 23485
       }
     },
     {
@@ -1102,12 +1102,12 @@
       "highalch": 3,
       "lowalch": 2,
       "current": {
-        "high": 500,
+        "high": 191,
         "low": 440,
-        "highTime": 1796621825,
-        "lowTime": 1796556154,
-        "highAgeSeconds": 23448,
-        "lowAgeSeconds": 89119
+        "highTime": 1796677709,
+        "lowTime": 1796683649,
+        "highAgeSeconds": 16942,
+        "lowAgeSeconds": 11002
       },
       "5m": {
         "avgHighPrice": null,
@@ -1122,10 +1122,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 500,
+        "avgLowPrice": 440,
+        "highPriceVolume": 5,
+        "lowPriceVolume": 1
       }
     },
     {
@@ -1137,30 +1137,30 @@
       "highalch": 2,
       "lowalch": 1,
       "current": {
-        "high": 301,
-        "low": 283,
-        "highTime": 1796645116,
-        "lowTime": 1796644024,
-        "highAgeSeconds": 157,
-        "lowAgeSeconds": 1249
+        "high": 299,
+        "low": 266,
+        "highTime": 1796693953,
+        "lowTime": 1796692799,
+        "highAgeSeconds": 698,
+        "lowAgeSeconds": 1852
       },
       "5m": {
-        "avgHighPrice": 289,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 1,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 295,
-        "avgLowPrice": 283,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 1735
+        "avgHighPrice": 293,
+        "avgLowPrice": 288,
+        "highPriceVolume": 2389,
+        "lowPriceVolume": 189
       },
       "24h": {
-        "avgHighPrice": 309,
-        "avgLowPrice": 305,
-        "highPriceVolume": 55842,
-        "lowPriceVolume": 72986
+        "avgHighPrice": 285,
+        "avgLowPrice": 293,
+        "highPriceVolume": 243498,
+        "lowPriceVolume": 54056
       }
     },
     {
@@ -1172,30 +1172,30 @@
       "highalch": 12,
       "lowalch": 8,
       "current": {
-        "high": 40,
+        "high": 29,
         "low": 28,
-        "highTime": 1796643083,
-        "lowTime": 1796645080,
-        "highAgeSeconds": 2190,
-        "lowAgeSeconds": 193
+        "highTime": 1796694357,
+        "lowTime": 1796693180,
+        "highAgeSeconds": 294,
+        "lowAgeSeconds": 1471
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 28,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 18
+        "avgHighPrice": 29,
+        "avgLowPrice": null,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 44,
-        "avgLowPrice": 42,
-        "highPriceVolume": 429,
-        "lowPriceVolume": 3533
+        "avgHighPrice": 30,
+        "avgLowPrice": null,
+        "highPriceVolume": 79,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 73,
-        "avgLowPrice": 47,
-        "highPriceVolume": 5840,
-        "lowPriceVolume": 11292
+        "avgHighPrice": 44,
+        "avgLowPrice": 42,
+        "highPriceVolume": 10563,
+        "lowPriceVolume": 7150
       }
     },
     {
@@ -1211,8 +1211,8 @@
         "low": 1063,
         "highTime": 1796550522,
         "lowTime": 1796600326,
-        "highAgeSeconds": 94751,
-        "lowAgeSeconds": 44947
+        "highAgeSeconds": 144129,
+        "lowAgeSeconds": 94325
       },
       "5m": {
         "avgHighPrice": null,
@@ -1227,10 +1227,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 24999,
         "avgLowPrice": 1063,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "highPriceVolume": 20,
+        "lowPriceVolume": 2
       }
     },
     {
@@ -1242,12 +1242,12 @@
       "highalch": 62,
       "lowalch": 41,
       "current": {
-        "high": 2200,
+        "high": 2126,
         "low": 2055,
-        "highTime": 1796641622,
-        "lowTime": 1796641892,
-        "highAgeSeconds": 3651,
-        "lowAgeSeconds": 3381
+        "highTime": 1796687938,
+        "lowTime": 1796692283,
+        "highAgeSeconds": 6713,
+        "lowAgeSeconds": 2368
       },
       "5m": {
         "avgHighPrice": null,
@@ -1256,16 +1256,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 2181,
-        "avgLowPrice": 2052,
-        "highPriceVolume": 1000,
-        "lowPriceVolume": 30
+        "avgHighPrice": 2126,
+        "avgLowPrice": 2055,
+        "highPriceVolume": 949,
+        "lowPriceVolume": 70
       },
       "24h": {
-        "avgHighPrice": 2082,
-        "avgLowPrice": 2029,
-        "highPriceVolume": 8494,
-        "lowPriceVolume": 15164
+        "avgHighPrice": 2114,
+        "avgLowPrice": 2041,
+        "highPriceVolume": 14195,
+        "lowPriceVolume": 4797
       }
     },
     {
@@ -1277,12 +1277,12 @@
       "highalch": 31,
       "lowalch": 20,
       "current": {
-        "high": 310,
-        "low": 302,
-        "highTime": 1796635823,
-        "lowTime": 1796644165,
-        "highAgeSeconds": 9450,
-        "lowAgeSeconds": 1108
+        "high": 305,
+        "low": 303,
+        "highTime": 1796686886,
+        "lowTime": 1796693657,
+        "highAgeSeconds": 7765,
+        "lowAgeSeconds": 994
       },
       "5m": {
         "avgHighPrice": null,
@@ -1291,16 +1291,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 302,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 99
+        "avgHighPrice": 305,
+        "avgLowPrice": 303,
+        "highPriceVolume": 2,
+        "lowPriceVolume": 15
       },
       "24h": {
-        "avgHighPrice": 309,
-        "avgLowPrice": 302,
-        "highPriceVolume": 728,
-        "lowPriceVolume": 1030
+        "avgHighPrice": 307,
+        "avgLowPrice": 299,
+        "highPriceVolume": 860,
+        "lowPriceVolume": 2438
       }
     },
     {
@@ -1312,12 +1312,12 @@
       "highalch": 15,
       "lowalch": 10,
       "current": {
-        "high": 2546,
-        "low": 2519,
-        "highTime": 1796642933,
-        "lowTime": 1796638357,
-        "highAgeSeconds": 2340,
-        "lowAgeSeconds": 6916
+        "high": 2500,
+        "low": 2005,
+        "highTime": 1796673461,
+        "lowTime": 1796688531,
+        "highAgeSeconds": 21190,
+        "lowAgeSeconds": 6120
       },
       "5m": {
         "avgHighPrice": null,
@@ -1326,16 +1326,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 2546,
-        "avgLowPrice": 2519,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 1
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 2546,
-        "avgLowPrice": 2005,
-        "highPriceVolume": 22933,
-        "lowPriceVolume": 1510
+        "avgHighPrice": 2539,
+        "avgLowPrice": 2059,
+        "highPriceVolume": 2984,
+        "lowPriceVolume": 103
       }
     },
     {
@@ -1347,30 +1347,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 186,
-        "low": 175,
-        "highTime": 1796645003,
-        "lowTime": 1796645158,
-        "highAgeSeconds": 270,
-        "lowAgeSeconds": 115
+        "high": 167,
+        "low": 152,
+        "highTime": 1796694580,
+        "lowTime": 1796693996,
+        "highAgeSeconds": 71,
+        "lowAgeSeconds": 655
       },
       "5m": {
-        "avgHighPrice": 186,
+        "avgHighPrice": 174,
         "avgLowPrice": null,
-        "highPriceVolume": 501,
+        "highPriceVolume": 1371,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 186,
-        "avgLowPrice": 176,
-        "highPriceVolume": 5463,
-        "lowPriceVolume": 1397
+        "avgHighPrice": 175,
+        "avgLowPrice": 156,
+        "highPriceVolume": 4237,
+        "lowPriceVolume": 5722
       },
       "24h": {
-        "avgHighPrice": 161,
-        "avgLowPrice": 153,
-        "highPriceVolume": 175996,
-        "lowPriceVolume": 145014
+        "avgHighPrice": 173,
+        "avgLowPrice": 156,
+        "highPriceVolume": 151240,
+        "lowPriceVolume": 114189
       }
     },
     {
@@ -1382,12 +1382,12 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 993,
-        "low": 422,
-        "highTime": 1796643407,
-        "lowTime": 1796634815,
-        "highAgeSeconds": 1866,
-        "lowAgeSeconds": 10458
+        "high": 312,
+        "low": 250,
+        "highTime": 1796693244,
+        "lowTime": 1796692179,
+        "highAgeSeconds": 1407,
+        "lowAgeSeconds": 2472
       },
       "5m": {
         "avgHighPrice": null,
@@ -1396,16 +1396,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 993,
+        "avgHighPrice": 721,
         "avgLowPrice": null,
-        "highPriceVolume": 3,
+        "highPriceVolume": 5,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 497,
-        "avgLowPrice": 242,
-        "highPriceVolume": 395,
-        "lowPriceVolume": 175
+        "avgHighPrice": 384,
+        "avgLowPrice": 287,
+        "highPriceVolume": 2160,
+        "lowPriceVolume": 17
       }
     },
     {
@@ -1418,29 +1418,29 @@
       "lowalch": 40,
       "current": {
         "high": 879,
-        "low": 788,
-        "highTime": 1796645013,
-        "lowTime": 1796644202,
-        "highAgeSeconds": 260,
-        "lowAgeSeconds": 1071
+        "low": 812,
+        "highTime": 1796694119,
+        "lowTime": 1796694384,
+        "highAgeSeconds": 532,
+        "lowAgeSeconds": 267
       },
       "5m": {
-        "avgHighPrice": 879,
-        "avgLowPrice": null,
-        "highPriceVolume": 48,
-        "lowPriceVolume": 0
+        "avgHighPrice": null,
+        "avgLowPrice": 812,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 23
       },
       "1h": {
-        "avgHighPrice": 862,
-        "avgLowPrice": 791,
-        "highPriceVolume": 626,
-        "lowPriceVolume": 177
+        "avgHighPrice": 864,
+        "avgLowPrice": 854,
+        "highPriceVolume": 278,
+        "lowPriceVolume": 283
       },
       "24h": {
-        "avgHighPrice": 892,
-        "avgLowPrice": 839,
-        "highPriceVolume": 27964,
-        "lowPriceVolume": 14145
+        "avgHighPrice": 875,
+        "avgLowPrice": 812,
+        "highPriceVolume": 16868,
+        "lowPriceVolume": 18139
       }
     },
     {
@@ -1452,12 +1452,12 @@
       "highalch": 18,
       "lowalch": 12,
       "current": {
-        "high": 1,
-        "low": 149,
-        "highTime": 1796622661,
-        "lowTime": 1796621887,
-        "highAgeSeconds": 22612,
-        "lowAgeSeconds": 23386
+        "high": 9999,
+        "low": 516,
+        "highTime": 1796688949,
+        "lowTime": 1796676133,
+        "highAgeSeconds": 5702,
+        "lowAgeSeconds": 18518
       },
       "5m": {
         "avgHighPrice": null,
@@ -1472,10 +1472,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 2208,
-        "avgLowPrice": 196,
-        "highPriceVolume": 7,
-        "lowPriceVolume": 18
+        "avgHighPrice": 7377,
+        "avgLowPrice": 249,
+        "highPriceVolume": 149,
+        "lowPriceVolume": 34
       }
     },
     {
@@ -1488,11 +1488,11 @@
       "lowalch": 1,
       "current": {
         "high": 71,
-        "low": 60,
-        "highTime": 1796624588,
-        "lowTime": 1796628671,
-        "highAgeSeconds": 20685,
-        "lowAgeSeconds": 16602
+        "low": 42,
+        "highTime": 1796683582,
+        "lowTime": 1796691119,
+        "highAgeSeconds": 11069,
+        "lowAgeSeconds": 3532
       },
       "5m": {
         "avgHighPrice": null,
@@ -1507,10 +1507,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 70,
-        "avgLowPrice": 54,
-        "highPriceVolume": 4228,
-        "lowPriceVolume": 711
+        "avgHighPrice": 69,
+        "avgLowPrice": 50,
+        "highPriceVolume": 13683,
+        "lowPriceVolume": 317
       }
     },
     {
@@ -1522,30 +1522,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 1244,
-        "low": 285,
-        "highTime": 1796644482,
-        "lowTime": 1796644930,
-        "highAgeSeconds": 791,
-        "lowAgeSeconds": 343
+        "high": 1346,
+        "low": 317,
+        "highTime": 1796694579,
+        "lowTime": 1796694413,
+        "highAgeSeconds": 72,
+        "lowAgeSeconds": 238
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 285,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 4
+        "avgHighPrice": 1346,
+        "avgLowPrice": 393,
+        "highPriceVolume": 4,
+        "lowPriceVolume": 19
       },
       "1h": {
-        "avgHighPrice": 1241,
-        "avgLowPrice": 448,
-        "highPriceVolume": 322,
-        "lowPriceVolume": 29
+        "avgHighPrice": 326,
+        "avgLowPrice": 385,
+        "highPriceVolume": 129,
+        "lowPriceVolume": 146
       },
       "24h": {
-        "avgHighPrice": 676,
-        "avgLowPrice": 348,
-        "highPriceVolume": 3072,
-        "lowPriceVolume": 1514
+        "avgHighPrice": 609,
+        "avgLowPrice": 295,
+        "highPriceVolume": 5228,
+        "lowPriceVolume": 2421
       }
     },
     {
@@ -1558,29 +1558,29 @@
       "lowalch": 29,
       "current": {
         "high": 200,
-        "low": 82,
-        "highTime": 1796641187,
-        "lowTime": 1796645215,
-        "highAgeSeconds": 4086,
-        "lowAgeSeconds": 58
+        "low": 65,
+        "highTime": 1796689955,
+        "lowTime": 1796694179,
+        "highAgeSeconds": 4696,
+        "lowAgeSeconds": 472
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": 82,
+        "avgLowPrice": null,
         "highPriceVolume": 0,
-        "lowPriceVolume": 14
+        "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 181,
-        "avgLowPrice": 85,
-        "highPriceVolume": 163,
-        "lowPriceVolume": 174
+        "avgHighPrice": 200,
+        "avgLowPrice": 95,
+        "highPriceVolume": 40,
+        "lowPriceVolume": 212
       },
       "24h": {
-        "avgHighPrice": 102,
-        "avgLowPrice": 77,
-        "highPriceVolume": 2444,
-        "lowPriceVolume": 8196
+        "avgHighPrice": 78,
+        "avgLowPrice": 68,
+        "highPriceVolume": 3421,
+        "lowPriceVolume": 8293
       }
     },
     {
@@ -1592,12 +1592,12 @@
       "highalch": 135,
       "lowalch": 90,
       "current": {
-        "high": 5706,
+        "high": 7146,
         "low": 4200,
-        "highTime": 1796635408,
-        "lowTime": 1796645199,
-        "highAgeSeconds": 9865,
-        "lowAgeSeconds": 74
+        "highTime": 1796689174,
+        "lowTime": 1796693858,
+        "highAgeSeconds": 5477,
+        "lowAgeSeconds": 793
       },
       "5m": {
         "avgHighPrice": null,
@@ -1612,10 +1612,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 5695,
-        "avgLowPrice": 3858,
-        "highPriceVolume": 8,
-        "lowPriceVolume": 22
+        "avgHighPrice": 5962,
+        "avgLowPrice": 4122,
+        "highPriceVolume": 12,
+        "lowPriceVolume": 18
       }
     },
     {
@@ -1629,10 +1629,10 @@
       "current": {
         "high": 4999,
         "low": 2688,
-        "highTime": 1796641718,
-        "lowTime": 1796639089,
-        "highAgeSeconds": 3555,
-        "lowAgeSeconds": 6184
+        "highTime": 1796692581,
+        "lowTime": 1796678630,
+        "highAgeSeconds": 2070,
+        "lowAgeSeconds": 16021
       },
       "5m": {
         "avgHighPrice": null,
@@ -1641,16 +1641,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 2688,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "avgHighPrice": 4999,
+        "avgLowPrice": null,
+        "highPriceVolume": 2,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 2725,
-        "avgLowPrice": 1678,
-        "highPriceVolume": 20,
-        "lowPriceVolume": 119
+        "avgHighPrice": 2726,
+        "avgLowPrice": 2015,
+        "highPriceVolume": 12,
+        "lowPriceVolume": 24
       }
     },
     {
@@ -1664,10 +1664,10 @@
       "current": {
         "high": 812,
         "low": 750,
-        "highTime": 1796635979,
+        "highTime": 1796676238,
         "lowTime": 1796629864,
-        "highAgeSeconds": 9294,
-        "lowAgeSeconds": 15409
+        "highAgeSeconds": 18413,
+        "lowAgeSeconds": 64787
       },
       "5m": {
         "avgHighPrice": null,
@@ -1682,10 +1682,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 9859,
+        "avgHighPrice": 7368,
         "avgLowPrice": 750,
-        "highPriceVolume": 9,
-        "lowPriceVolume": 2
+        "highPriceVolume": 12,
+        "lowPriceVolume": 6
       }
     },
     {
@@ -1697,12 +1697,12 @@
       "highalch": 1200,
       "lowalch": 800,
       "current": {
-        "high": 2242,
+        "high": 3000,
         "low": 2274,
-        "highTime": 1796642706,
-        "lowTime": 1796643610,
-        "highAgeSeconds": 2567,
-        "lowAgeSeconds": 1663
+        "highTime": 1796684558,
+        "lowTime": 1796684936,
+        "highAgeSeconds": 10093,
+        "lowAgeSeconds": 9715
       },
       "5m": {
         "avgHighPrice": null,
@@ -1711,16 +1711,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 3000,
+        "avgLowPrice": 2274,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 1
       },
       "24h": {
-        "avgHighPrice": 2682,
-        "avgLowPrice": 2253,
-        "highPriceVolume": 7,
-        "lowPriceVolume": 13
+        "avgHighPrice": 2676,
+        "avgLowPrice": 2257,
+        "highPriceVolume": 10,
+        "lowPriceVolume": 16
       }
     },
     {
@@ -1732,18 +1732,18 @@
       "highalch": 1200,
       "lowalch": 800,
       "current": {
-        "high": 1333,
+        "high": 1634,
         "low": 1500,
-        "highTime": 1796621775,
-        "lowTime": 1796645176,
-        "highAgeSeconds": 23498,
-        "lowAgeSeconds": 97
+        "highTime": 1796679981,
+        "lowTime": 1796684806,
+        "highAgeSeconds": 14670,
+        "lowAgeSeconds": 9845
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": 1500,
+        "avgLowPrice": null,
         "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 0
       },
       "1h": {
         "avgHighPrice": null,
@@ -1752,10 +1752,10 @@
         "lowPriceVolume": 1
       },
       "24h": {
-        "avgHighPrice": 2028,
-        "avgLowPrice": 1590,
-        "highPriceVolume": 4,
-        "lowPriceVolume": 8
+        "avgHighPrice": 1859,
+        "avgLowPrice": 1500,
+        "highPriceVolume": 10,
+        "lowPriceVolume": 9
       }
     },
     {
@@ -1767,12 +1767,12 @@
       "highalch": 1200,
       "lowalch": 800,
       "current": {
-        "high": 1999,
+        "high": 2234,
         "low": 2000,
-        "highTime": 1796617792,
-        "lowTime": 1796634832,
-        "highAgeSeconds": 27481,
-        "lowAgeSeconds": 10441
+        "highTime": 1796679438,
+        "lowTime": 1796684803,
+        "highAgeSeconds": 15213,
+        "lowAgeSeconds": 9848
       },
       "5m": {
         "avgHighPrice": null,
@@ -1782,15 +1782,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 2000,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 1
       },
       "24h": {
-        "avgHighPrice": 3523,
-        "avgLowPrice": 1765,
-        "highPriceVolume": 5,
-        "lowPriceVolume": 17
+        "avgHighPrice": 2158,
+        "avgLowPrice": 1923,
+        "highPriceVolume": 8,
+        "lowPriceVolume": 13
       }
     },
     {
@@ -1804,28 +1804,28 @@
       "current": {
         "high": 20000,
         "low": 3311,
-        "highTime": 1796626636,
-        "lowTime": 1796645096,
-        "highAgeSeconds": 18637,
-        "lowAgeSeconds": 177
+        "highTime": 1796684567,
+        "lowTime": 1796691003,
+        "highAgeSeconds": 10084,
+        "lowAgeSeconds": 3648
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": 3311,
+        "avgLowPrice": null,
         "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 3311,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "avgHighPrice": 20000,
+        "avgLowPrice": null,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 3330,
-        "avgLowPrice": 3175,
-        "highPriceVolume": 8,
-        "lowPriceVolume": 14
+        "avgHighPrice": 11997,
+        "avgLowPrice": 3252,
+        "highPriceVolume": 11,
+        "lowPriceVolume": 9
       }
     },
     {
@@ -1837,30 +1837,30 @@
       "highalch": 96,
       "lowalch": 64,
       "current": {
-        "high": 999,
-        "low": 350,
-        "highTime": 1796599447,
-        "lowTime": 1796634777,
-        "highAgeSeconds": 45826,
-        "lowAgeSeconds": 10496
+        "high": 787,
+        "low": 787,
+        "highTime": 1796694346,
+        "lowTime": 1796686445,
+        "highAgeSeconds": 305,
+        "lowAgeSeconds": 8206
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 659,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 3,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 999,
+        "avgLowPrice": 787,
+        "highPriceVolume": 2,
+        "lowPriceVolume": 1
       },
       "24h": {
-        "avgHighPrice": 787,
-        "avgLowPrice": 755,
-        "highPriceVolume": 14,
-        "lowPriceVolume": 115
+        "avgHighPrice": 996,
+        "avgLowPrice": 878,
+        "highPriceVolume": 165,
+        "lowPriceVolume": 125
       }
     },
     {
@@ -1872,12 +1872,12 @@
       "highalch": 24,
       "lowalch": 16,
       "current": {
-        "high": 970,
-        "low": 900,
-        "highTime": 1796640554,
-        "lowTime": 1796634338,
-        "highAgeSeconds": 4719,
-        "lowAgeSeconds": 10935
+        "high": 1001,
+        "low": 553,
+        "highTime": 1796687863,
+        "lowTime": 1796690993,
+        "highAgeSeconds": 6788,
+        "lowAgeSeconds": 3658
       },
       "5m": {
         "avgHighPrice": null,
@@ -1886,16 +1886,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 970,
+        "avgHighPrice": 855,
         "avgLowPrice": null,
-        "highPriceVolume": 1,
+        "highPriceVolume": 3,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 2504,
-        "avgLowPrice": 946,
-        "highPriceVolume": 8,
-        "lowPriceVolume": 41
+        "avgHighPrice": 3646,
+        "avgLowPrice": 966,
+        "highPriceVolume": 20,
+        "lowPriceVolume": 28
       }
     },
     {
@@ -1909,10 +1909,10 @@
       "current": {
         "high": 1,
         "low": 295,
-        "highTime": 1796615403,
+        "highTime": 1796676429,
         "lowTime": 1795031010,
-        "highAgeSeconds": 29870,
-        "lowAgeSeconds": 1614263
+        "highAgeSeconds": 18222,
+        "lowAgeSeconds": 1663641
       },
       "5m": {
         "avgHighPrice": null,
@@ -1927,9 +1927,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 156,
+        "avgHighPrice": 144,
         "avgLowPrice": null,
-        "highPriceVolume": 6,
+        "highPriceVolume": 4,
         "lowPriceVolume": 0
       }
     },
@@ -1944,10 +1944,10 @@
       "current": {
         "high": 1261,
         "low": 203,
-        "highTime": 1796644552,
-        "lowTime": 1796625319,
-        "highAgeSeconds": 721,
-        "lowAgeSeconds": 19954
+        "highTime": 1796694180,
+        "lowTime": 1796693245,
+        "highAgeSeconds": 471,
+        "lowAgeSeconds": 1406
       },
       "5m": {
         "avgHighPrice": null,
@@ -1957,15 +1957,15 @@
       },
       "1h": {
         "avgHighPrice": 1261,
-        "avgLowPrice": null,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 0
+        "avgLowPrice": 203,
+        "highPriceVolume": 6,
+        "lowPriceVolume": 1
       },
       "24h": {
-        "avgHighPrice": 1831,
-        "avgLowPrice": null,
-        "highPriceVolume": 51,
-        "lowPriceVolume": 0
+        "avgHighPrice": 3280,
+        "avgLowPrice": 710,
+        "highPriceVolume": 62,
+        "lowPriceVolume": 7
       }
     },
     {
@@ -1977,30 +1977,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 200,
-        "low": 240,
-        "highTime": 1796645060,
-        "lowTime": 1796625947,
-        "highAgeSeconds": 213,
-        "lowAgeSeconds": 19326
+        "high": 225,
+        "low": 208,
+        "highTime": 1796694519,
+        "lowTime": 1796693037,
+        "highAgeSeconds": 132,
+        "lowAgeSeconds": 1614
       },
       "5m": {
-        "avgHighPrice": 184,
+        "avgHighPrice": 225,
         "avgLowPrice": null,
-        "highPriceVolume": 15,
+        "highPriceVolume": 2,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 182,
-        "avgLowPrice": null,
-        "highPriceVolume": 180,
-        "lowPriceVolume": 0
+        "avgHighPrice": 250,
+        "avgLowPrice": 212,
+        "highPriceVolume": 33,
+        "lowPriceVolume": 14
       },
       "24h": {
-        "avgHighPrice": 316,
-        "avgLowPrice": 204,
-        "highPriceVolume": 491,
-        "lowPriceVolume": 853
+        "avgHighPrice": 256,
+        "avgLowPrice": 201,
+        "highPriceVolume": 951,
+        "lowPriceVolume": 725
       }
     },
     {
@@ -2012,30 +2012,30 @@
       "highalch": 180,
       "lowalch": 120,
       "current": {
-        "high": 109619,
-        "low": 101000,
-        "highTime": 1796635240,
-        "lowTime": 1796645076,
-        "highAgeSeconds": 10033,
-        "lowAgeSeconds": 197
+        "high": 104139,
+        "low": 101001,
+        "highTime": 1796691871,
+        "lowTime": 1796694485,
+        "highAgeSeconds": 2780,
+        "lowAgeSeconds": 166
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": 101000,
+        "avgLowPrice": 101001,
         "highPriceVolume": 0,
         "lowPriceVolume": 1
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 108183,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 12
+        "avgHighPrice": 102000,
+        "avgLowPrice": 101001,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 13
       },
       "24h": {
-        "avgHighPrice": 166666,
-        "avgLowPrice": 165615,
-        "highPriceVolume": 1611,
-        "lowPriceVolume": 575
+        "avgHighPrice": 157745,
+        "avgLowPrice": 169944,
+        "highPriceVolume": 1062,
+        "lowPriceVolume": 927
       }
     },
     {
@@ -2047,12 +2047,12 @@
       "highalch": 60,
       "lowalch": 40,
       "current": {
-        "high": 105,
+        "high": 110,
         "low": 1000,
-        "highTime": 1796619891,
+        "highTime": 1796691228,
         "lowTime": 1795363095,
-        "highAgeSeconds": 25382,
-        "lowAgeSeconds": 1282178
+        "highAgeSeconds": 3423,
+        "lowAgeSeconds": 1331556
       },
       "5m": {
         "avgHighPrice": null,
@@ -2061,15 +2061,15 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 105,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 1041,
+        "avgHighPrice": 231,
         "avgLowPrice": null,
-        "highPriceVolume": 10,
+        "highPriceVolume": 15,
         "lowPriceVolume": 0
       }
     },
@@ -2082,30 +2082,30 @@
       "highalch": 60,
       "lowalch": 40,
       "current": {
-        "high": 147,
+        "high": 39,
         "low": 5,
-        "highTime": 1796634210,
-        "lowTime": 1796615334,
-        "highAgeSeconds": 11063,
-        "lowAgeSeconds": 29939
+        "highTime": 1796694350,
+        "lowTime": 1796676971,
+        "highAgeSeconds": 301,
+        "lowAgeSeconds": 17680
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 39,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 130,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "24h": {
         "avgHighPrice": 12,
         "avgLowPrice": 5,
-        "highPriceVolume": 30,
-        "lowPriceVolume": 6
+        "highPriceVolume": 403,
+        "lowPriceVolume": 8
       }
     },
     {
@@ -2117,12 +2117,12 @@
       "highalch": 60,
       "lowalch": 40,
       "current": {
-        "high": 114,
+        "high": 57,
         "low": 134,
-        "highTime": 1796645186,
+        "highTime": 1796693417,
         "lowTime": 1796132885,
-        "highAgeSeconds": 87,
-        "lowAgeSeconds": 512388
+        "highAgeSeconds": 1234,
+        "lowAgeSeconds": 561766
       },
       "5m": {
         "avgHighPrice": null,
@@ -2131,15 +2131,15 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 114,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 2,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 106,
+        "avgHighPrice": 77,
         "avgLowPrice": null,
-        "highPriceVolume": 28,
+        "highPriceVolume": 32,
         "lowPriceVolume": 0
       }
     },
@@ -2152,12 +2152,12 @@
       "highalch": 60,
       "lowalch": 40,
       "current": {
-        "high": 3,
+        "high": 265,
         "low": 2,
-        "highTime": 1796637981,
+        "highTime": 1796689927,
         "lowTime": 1796569338,
-        "highAgeSeconds": 7292,
-        "lowAgeSeconds": 75935
+        "highAgeSeconds": 4724,
+        "lowAgeSeconds": 125313
       },
       "5m": {
         "avgHighPrice": null,
@@ -2166,16 +2166,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 3,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 1,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 3,
+        "avgHighPrice": 4,
         "avgLowPrice": 2,
-        "highPriceVolume": 22,
-        "lowPriceVolume": 7
+        "highPriceVolume": 283,
+        "lowPriceVolume": 6
       }
     },
     {
@@ -2187,12 +2187,12 @@
       "highalch": 210,
       "lowalch": 140,
       "current": {
-        "high": 509,
+        "high": 1095,
         "low": 450,
-        "highTime": 1796643537,
-        "lowTime": 1796641727,
-        "highAgeSeconds": 1736,
-        "lowAgeSeconds": 3546
+        "highTime": 1796692716,
+        "lowTime": 1796691785,
+        "highAgeSeconds": 1935,
+        "lowAgeSeconds": 2866
       },
       "5m": {
         "avgHighPrice": null,
@@ -2202,15 +2202,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": 450,
+        "avgLowPrice": null,
         "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 965,
-        "avgLowPrice": 1112,
-        "highPriceVolume": 555,
-        "lowPriceVolume": 412
+        "avgHighPrice": 1101,
+        "avgLowPrice": 723,
+        "highPriceVolume": 915,
+        "lowPriceVolume": 223
       }
     },
     {
@@ -2222,12 +2222,12 @@
       "highalch": 1800,
       "lowalch": 1200,
       "current": {
-        "high": 245000,
+        "high": 200000,
         "low": 158627,
-        "highTime": 1796630777,
+        "highTime": 1796689388,
         "lowTime": 1796624655,
-        "highAgeSeconds": 14496,
-        "lowAgeSeconds": 20618
+        "highAgeSeconds": 5263,
+        "lowAgeSeconds": 69996
       },
       "5m": {
         "avgHighPrice": null,
@@ -2242,10 +2242,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 116403,
-        "avgLowPrice": 104946,
-        "highPriceVolume": 33,
-        "lowPriceVolume": 8
+        "avgHighPrice": 195581,
+        "avgLowPrice": 95157,
+        "highPriceVolume": 14,
+        "lowPriceVolume": 4
       }
     },
     {
@@ -2261,8 +2261,8 @@
         "low": 140,
         "highTime": 1796442675,
         "lowTime": 1796636512,
-        "highAgeSeconds": 202598,
-        "lowAgeSeconds": 8761
+        "highAgeSeconds": 251976,
+        "lowAgeSeconds": 58139
       },
       "5m": {
         "avgHighPrice": null,
@@ -2277,9 +2277,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 258,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 3,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       }
     },
@@ -2294,10 +2294,10 @@
       "current": {
         "high": 183,
         "low": 150,
-        "highTime": 1796632302,
+        "highTime": 1796692802,
         "lowTime": 1796628584,
-        "highAgeSeconds": 12971,
-        "lowAgeSeconds": 16689
+        "highAgeSeconds": 1849,
+        "lowAgeSeconds": 66067
       },
       "5m": {
         "avgHighPrice": null,
@@ -2312,10 +2312,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 133,
-        "avgLowPrice": null,
-        "highPriceVolume": 8,
-        "lowPriceVolume": 0
+        "avgHighPrice": 160,
+        "avgLowPrice": 169,
+        "highPriceVolume": 3,
+        "lowPriceVolume": 1
       }
     },
     {
@@ -2327,12 +2327,12 @@
       "highalch": 210,
       "lowalch": 140,
       "current": {
-        "high": 20000,
+        "high": 120,
         "low": 250,
-        "highTime": 1796609357,
+        "highTime": 1796689198,
         "lowTime": 1795837571,
-        "highAgeSeconds": 35916,
-        "lowAgeSeconds": 807702
+        "highAgeSeconds": 5453,
+        "lowAgeSeconds": 857080
       },
       "5m": {
         "avgHighPrice": null,
@@ -2347,7 +2347,7 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 246,
+        "avgHighPrice": 243,
         "avgLowPrice": null,
         "highPriceVolume": 4,
         "lowPriceVolume": 0
@@ -2363,11 +2363,11 @@
       "lowalch": 140,
       "current": {
         "high": 150,
-        "low": 5,
-        "highTime": 1796641519,
-        "lowTime": 1796628796,
-        "highAgeSeconds": 3754,
-        "lowAgeSeconds": 16477
+        "low": 136,
+        "highTime": 1796689153,
+        "lowTime": 1796652600,
+        "highAgeSeconds": 5498,
+        "lowAgeSeconds": 42051
       },
       "5m": {
         "avgHighPrice": null,
@@ -2382,10 +2382,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 147,
-        "avgLowPrice": 5,
-        "highPriceVolume": 11,
-        "lowPriceVolume": 1
+        "avgHighPrice": 148,
+        "avgLowPrice": null,
+        "highPriceVolume": 6,
+        "lowPriceVolume": 0
       }
     },
     {
@@ -2397,12 +2397,12 @@
       "highalch": 108,
       "lowalch": 72,
       "current": {
-        "high": 32661,
+        "high": 31300,
         "low": 30000,
-        "highTime": 1796630289,
-        "lowTime": 1796638375,
-        "highAgeSeconds": 14984,
-        "lowAgeSeconds": 6898
+        "highTime": 1796688308,
+        "lowTime": 1796693604,
+        "highAgeSeconds": 6343,
+        "lowAgeSeconds": 1047
       },
       "5m": {
         "avgHighPrice": null,
@@ -2412,15 +2412,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": 30000,
+        "avgLowPrice": null,
         "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 26203,
-        "avgLowPrice": 25026,
-        "highPriceVolume": 5,
-        "lowPriceVolume": 75
+        "avgHighPrice": 29539,
+        "avgLowPrice": 29095,
+        "highPriceVolume": 36,
+        "lowPriceVolume": 58
       }
     },
     {
@@ -2432,12 +2432,12 @@
       "highalch": 53,
       "lowalch": 35,
       "current": {
-        "high": 476094,
-        "low": 399000,
-        "highTime": 1796641506,
-        "lowTime": 1796631388,
-        "highAgeSeconds": 3767,
-        "lowAgeSeconds": 13885
+        "high": 411759,
+        "low": 400201,
+        "highTime": 1796689032,
+        "lowTime": 1796684144,
+        "highAgeSeconds": 5619,
+        "lowAgeSeconds": 10507
       },
       "5m": {
         "avgHighPrice": null,
@@ -2452,9 +2452,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 486102,
-        "avgLowPrice": 423403,
-        "highPriceVolume": 14,
+        "avgHighPrice": 424336,
+        "avgLowPrice": 404857,
+        "highPriceVolume": 18,
         "lowPriceVolume": 14
       }
     },
@@ -2470,9 +2470,9 @@
         "high": 18911,
         "low": 9000,
         "highTime": 1796608420,
-        "lowTime": 1796643918,
-        "highAgeSeconds": 36853,
-        "lowAgeSeconds": 1355
+        "lowTime": 1796689628,
+        "highAgeSeconds": 86231,
+        "lowAgeSeconds": 5023
       },
       "5m": {
         "avgHighPrice": null,
@@ -2487,10 +2487,10 @@
         "lowPriceVolume": 1
       },
       "24h": {
-        "avgHighPrice": 70000,
-        "avgLowPrice": 8857,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 25
+        "avgHighPrice": 8973,
+        "avgLowPrice": 8869,
+        "highPriceVolume": 3,
+        "lowPriceVolume": 34
       }
     },
     {
@@ -2502,12 +2502,12 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 9000,
+        "high": 1467,
         "low": 4001,
-        "highTime": 1796623623,
-        "lowTime": 1796643080,
-        "highAgeSeconds": 21650,
-        "lowAgeSeconds": 2193
+        "highTime": 1796670256,
+        "lowTime": 1796686161,
+        "highAgeSeconds": 24395,
+        "lowAgeSeconds": 8490
       },
       "5m": {
         "avgHighPrice": null,
@@ -2517,15 +2517,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": 4689,
+        "avgLowPrice": 4001,
         "highPriceVolume": 0,
-        "lowPriceVolume": 2
+        "lowPriceVolume": 4
       },
       "24h": {
-        "avgHighPrice": 8429,
-        "avgLowPrice": 3771,
-        "highPriceVolume": 7,
-        "lowPriceVolume": 27
+        "avgHighPrice": 8357,
+        "avgLowPrice": 3690,
+        "highPriceVolume": 9,
+        "lowPriceVolume": 31
       }
     },
     {
@@ -2537,12 +2537,12 @@
       "highalch": 6000,
       "lowalch": 4000,
       "current": {
-        "high": 5030,
-        "low": 5,
-        "highTime": 1796608142,
-        "lowTime": 1796630566,
-        "highAgeSeconds": 37131,
-        "lowAgeSeconds": 14707
+        "high": 1828,
+        "low": 3376,
+        "highTime": 1796686410,
+        "lowTime": 1796690663,
+        "highAgeSeconds": 8241,
+        "lowAgeSeconds": 3988
       },
       "5m": {
         "avgHighPrice": null,
@@ -2551,16 +2551,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 2186,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 2,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 5506,
-        "avgLowPrice": 4922,
-        "highPriceVolume": 7,
-        "lowPriceVolume": 17
+        "avgHighPrice": 16189,
+        "avgLowPrice": 4916,
+        "highPriceVolume": 8,
+        "lowPriceVolume": 15
       }
     },
     {
@@ -2572,30 +2572,30 @@
       "highalch": 6,
       "lowalch": 4,
       "current": {
-        "high": 3893,
-        "low": 3751,
-        "highTime": 1796645096,
-        "lowTime": 1796644256,
-        "highAgeSeconds": 177,
-        "lowAgeSeconds": 1017
+        "high": 4036,
+        "low": 3747,
+        "highTime": 1796694596,
+        "lowTime": 1796693564,
+        "highAgeSeconds": 55,
+        "lowAgeSeconds": 1087
       },
       "5m": {
-        "avgHighPrice": 3892,
+        "avgHighPrice": 3935,
         "avgLowPrice": null,
-        "highPriceVolume": 11,
+        "highPriceVolume": 27,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 3963,
-        "avgLowPrice": 3751,
-        "highPriceVolume": 212,
-        "lowPriceVolume": 181
+        "avgHighPrice": 3958,
+        "avgLowPrice": 3750,
+        "highPriceVolume": 332,
+        "lowPriceVolume": 903
       },
       "24h": {
-        "avgHighPrice": 4273,
-        "avgLowPrice": 3831,
-        "highPriceVolume": 5386,
-        "lowPriceVolume": 6353
+        "avgHighPrice": 3998,
+        "avgLowPrice": 3766,
+        "highPriceVolume": 6022,
+        "lowPriceVolume": 6717
       }
     },
     {
@@ -2607,30 +2607,30 @@
       "highalch": 516,
       "lowalch": 344,
       "current": {
-        "high": 2854,
-        "low": 7342,
-        "highTime": 1796618864,
-        "lowTime": 1796642839,
-        "highAgeSeconds": 26409,
-        "lowAgeSeconds": 2434
+        "high": 2712,
+        "low": 2570,
+        "highTime": 1796694431,
+        "lowTime": 1796694288,
+        "highAgeSeconds": 220,
+        "lowAgeSeconds": 363
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 2712,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 2577,
+        "avgLowPrice": 2660,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 3
       },
       "24h": {
-        "avgHighPrice": 4215,
-        "avgLowPrice": 2634,
-        "highPriceVolume": 49,
-        "lowPriceVolume": 24
+        "avgHighPrice": 1902,
+        "avgLowPrice": 3339,
+        "highPriceVolume": 26,
+        "lowPriceVolume": 66
       }
     },
     {
@@ -2645,9 +2645,9 @@
         "high": 1557,
         "low": 135,
         "highTime": 1796588406,
-        "lowTime": 1796499178,
-        "highAgeSeconds": 56867,
-        "lowAgeSeconds": 146095
+        "lowTime": 1796671048,
+        "highAgeSeconds": 106245,
+        "lowAgeSeconds": 23603
       },
       "5m": {
         "avgHighPrice": null,
@@ -2662,10 +2662,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 135,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 5
+        "avgHighPrice": 1557,
+        "avgLowPrice": null,
+        "highPriceVolume": 17,
+        "lowPriceVolume": 0
       }
     },
     {
@@ -2677,30 +2677,30 @@
       "highalch": 2,
       "lowalch": 1,
       "current": {
-        "high": 194,
-        "low": 192,
-        "highTime": 1796634220,
-        "lowTime": 1796643991,
-        "highAgeSeconds": 11053,
-        "lowAgeSeconds": 1282
+        "high": 155,
+        "low": 148,
+        "highTime": 1796694424,
+        "lowTime": 1796682684,
+        "highAgeSeconds": 227,
+        "lowAgeSeconds": 11967
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 155,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 100,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 192,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 10
+        "avgHighPrice": 155,
+        "avgLowPrice": null,
+        "highPriceVolume": 3350,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 178,
-        "avgLowPrice": 167,
-        "highPriceVolume": 4405,
-        "lowPriceVolume": 1168
+        "avgHighPrice": 197,
+        "avgLowPrice": 170,
+        "highPriceVolume": 890,
+        "lowPriceVolume": 2536
       }
     },
     {
@@ -2747,12 +2747,12 @@
       "highalch": 24,
       "lowalch": 16,
       "current": {
-        "high": 480,
-        "low": 451,
-        "highTime": 1796638578,
-        "lowTime": 1796645145,
-        "highAgeSeconds": 6695,
-        "lowAgeSeconds": 128
+        "high": 517,
+        "low": 490,
+        "highTime": 1796693764,
+        "lowTime": 1796693468,
+        "highAgeSeconds": 887,
+        "lowAgeSeconds": 1183
       },
       "5m": {
         "avgHighPrice": null,
@@ -2761,16 +2761,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 480,
-        "avgLowPrice": 459,
-        "highPriceVolume": 342,
-        "lowPriceVolume": 287
+        "avgHighPrice": 503,
+        "avgLowPrice": 499,
+        "highPriceVolume": 26,
+        "lowPriceVolume": 322
       },
       "24h": {
-        "avgHighPrice": 518,
-        "avgLowPrice": 485,
-        "highPriceVolume": 5985,
-        "lowPriceVolume": 22750
+        "avgHighPrice": 508,
+        "avgLowPrice": 472,
+        "highPriceVolume": 10749,
+        "lowPriceVolume": 34509
       }
     },
     {
@@ -2782,30 +2782,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 130,
-        "low": 120,
-        "highTime": 1796645166,
-        "lowTime": 1796644879,
-        "highAgeSeconds": 107,
-        "lowAgeSeconds": 394
+        "high": 129,
+        "low": 122,
+        "highTime": 1796694583,
+        "lowTime": 1796694491,
+        "highAgeSeconds": 68,
+        "lowAgeSeconds": 160
       },
       "5m": {
-        "avgHighPrice": 130,
-        "avgLowPrice": 120,
-        "highPriceVolume": 2217,
-        "lowPriceVolume": 8
+        "avgHighPrice": 129,
+        "avgLowPrice": 123,
+        "highPriceVolume": 1198,
+        "lowPriceVolume": 256
       },
       "1h": {
-        "avgHighPrice": 130,
-        "avgLowPrice": 123,
-        "highPriceVolume": 8093,
-        "lowPriceVolume": 5669
+        "avgHighPrice": 129,
+        "avgLowPrice": 122,
+        "highPriceVolume": 21569,
+        "lowPriceVolume": 6461
       },
       "24h": {
-        "avgHighPrice": 127,
-        "avgLowPrice": 120,
-        "highPriceVolume": 368627,
-        "lowPriceVolume": 157860
+        "avgHighPrice": 128,
+        "avgLowPrice": 121,
+        "highPriceVolume": 367743,
+        "lowPriceVolume": 247659
       }
     },
     {
@@ -2817,30 +2817,30 @@
       "highalch": 24,
       "lowalch": 16,
       "current": {
-        "high": 286,
-        "low": 133,
-        "highTime": 1796645059,
-        "lowTime": 1796645174,
-        "highAgeSeconds": 214,
-        "lowAgeSeconds": 99
+        "high": 419,
+        "low": 343,
+        "highTime": 1796694582,
+        "lowTime": 1796691283,
+        "highAgeSeconds": 69,
+        "lowAgeSeconds": 3368
       },
       "5m": {
-        "avgHighPrice": 286,
+        "avgHighPrice": 419,
         "avgLowPrice": null,
-        "highPriceVolume": 2,
+        "highPriceVolume": 602,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 290,
-        "avgLowPrice": 133,
-        "highPriceVolume": 747,
-        "lowPriceVolume": 98
+        "avgHighPrice": 289,
+        "avgLowPrice": 129,
+        "highPriceVolume": 274,
+        "lowPriceVolume": 109
       },
       "24h": {
-        "avgHighPrice": 288,
-        "avgLowPrice": 203,
-        "highPriceVolume": 28585,
-        "lowPriceVolume": 2454
+        "avgHighPrice": 300,
+        "avgLowPrice": 202,
+        "highPriceVolume": 29626,
+        "lowPriceVolume": 2850
       }
     },
     {
@@ -2852,12 +2852,12 @@
       "highalch": 180,
       "lowalch": 120,
       "current": {
-        "high": 178,
+        "high": 432,
         "low": 500,
-        "highTime": 1796606736,
+        "highTime": 1796678721,
         "lowTime": 1795829862,
-        "highAgeSeconds": 38537,
-        "lowAgeSeconds": 815411
+        "highAgeSeconds": 15930,
+        "lowAgeSeconds": 864789
       },
       "5m": {
         "avgHighPrice": null,
@@ -2872,7 +2872,7 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 68,
+        "avgHighPrice": 270,
         "avgLowPrice": null,
         "highPriceVolume": 4,
         "lowPriceVolume": 0
@@ -2889,28 +2889,28 @@
       "current": {
         "high": 2800,
         "low": 1,
-        "highTime": 1796637150,
-        "lowTime": 1796634764,
-        "highAgeSeconds": 8123,
-        "lowAgeSeconds": 10509
+        "highTime": 1796694430,
+        "lowTime": 1796670608,
+        "highAgeSeconds": 221,
+        "lowAgeSeconds": 24043
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 2800,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 2295,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 5,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 2603,
-        "avgLowPrice": null,
-        "highPriceVolume": 65,
-        "lowPriceVolume": 0
+        "avgHighPrice": 2636,
+        "avgLowPrice": 2000,
+        "highPriceVolume": 80,
+        "lowPriceVolume": 12
       }
     },
     {
@@ -2922,12 +2922,12 @@
       "highalch": 180,
       "lowalch": 120,
       "current": {
-        "high": 500,
+        "high": 50000,
         "low": 126,
-        "highTime": 1796280019,
-        "lowTime": 1796615707,
-        "highAgeSeconds": 365254,
-        "lowAgeSeconds": 29566
+        "highTime": 1796682805,
+        "lowTime": 1796691291,
+        "highAgeSeconds": 11846,
+        "lowAgeSeconds": 3360
       },
       "5m": {
         "avgHighPrice": null,
@@ -2937,13 +2937,13 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 126,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 1
       },
       "24h": {
         "avgHighPrice": null,
-        "avgLowPrice": 126,
+        "avgLowPrice": 181,
         "highPriceVolume": 0,
         "lowPriceVolume": 16
       }
@@ -2961,8 +2961,8 @@
         "low": 45,
         "highTime": 1796596225,
         "lowTime": 1796500150,
-        "highAgeSeconds": 49048,
-        "lowAgeSeconds": 145123
+        "highAgeSeconds": 98426,
+        "lowAgeSeconds": 194501
       },
       "5m": {
         "avgHighPrice": null,
@@ -2977,10 +2977,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 45,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 2
+        "avgHighPrice": 184,
+        "avgLowPrice": null,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 0
       }
     },
     {
@@ -2992,30 +2992,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 900,
-        "low": 770,
-        "highTime": 1796644587,
-        "lowTime": 1796641436,
-        "highAgeSeconds": 686,
-        "lowAgeSeconds": 3837
+        "high": 1000,
+        "low": 620,
+        "highTime": 1796694470,
+        "lowTime": 1796694573,
+        "highAgeSeconds": 181,
+        "lowAgeSeconds": 78
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 1000,
+        "avgLowPrice": 579,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 2
       },
       "1h": {
-        "avgHighPrice": 900,
-        "avgLowPrice": null,
-        "highPriceVolume": 3,
-        "lowPriceVolume": 0
+        "avgHighPrice": 1000,
+        "avgLowPrice": 621,
+        "highPriceVolume": 5,
+        "lowPriceVolume": 15
       },
       "24h": {
-        "avgHighPrice": 923,
-        "avgLowPrice": 511,
-        "highPriceVolume": 341,
-        "lowPriceVolume": 239
+        "avgHighPrice": 830,
+        "avgLowPrice": 659,
+        "highPriceVolume": 205,
+        "lowPriceVolume": 199
       }
     },
     {
@@ -3027,29 +3027,29 @@
       "highalch": 12,
       "lowalch": 8,
       "current": {
-        "high": 596,
+        "high": 658,
         "low": 514,
-        "highTime": 1796617735,
-        "lowTime": 1796601935,
-        "highAgeSeconds": 27538,
-        "lowAgeSeconds": 43338
+        "highTime": 1796694519,
+        "lowTime": 1796685683,
+        "highAgeSeconds": 132,
+        "lowAgeSeconds": 8968
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 658,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 658,
+        "avgLowPrice": 514,
+        "highPriceVolume": 3,
+        "lowPriceVolume": 6
       },
       "24h": {
-        "avgHighPrice": 1464,
-        "avgLowPrice": 514,
-        "highPriceVolume": 10,
+        "avgHighPrice": 1455,
+        "avgLowPrice": 604,
+        "highPriceVolume": 69,
         "lowPriceVolume": 9
       }
     },
@@ -3062,30 +3062,30 @@
       "highalch": 39,
       "lowalch": 26,
       "current": {
-        "high": 194,
-        "low": 171,
-        "highTime": 1796644936,
-        "lowTime": 1796645197,
-        "highAgeSeconds": 337,
-        "lowAgeSeconds": 76
+        "high": 198,
+        "low": 170,
+        "highTime": 1796694013,
+        "lowTime": 1796694463,
+        "highAgeSeconds": 638,
+        "lowAgeSeconds": 188
       },
       "5m": {
-        "avgHighPrice": 194,
-        "avgLowPrice": 171,
-        "highPriceVolume": 48,
-        "lowPriceVolume": 39
+        "avgHighPrice": null,
+        "avgLowPrice": 170,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 11
       },
       "1h": {
-        "avgHighPrice": 207,
-        "avgLowPrice": 196,
-        "highPriceVolume": 646,
-        "lowPriceVolume": 374
+        "avgHighPrice": 189,
+        "avgLowPrice": 155,
+        "highPriceVolume": 1510,
+        "lowPriceVolume": 12704
       },
       "24h": {
-        "avgHighPrice": 185,
-        "avgLowPrice": 165,
-        "highPriceVolume": 58042,
-        "lowPriceVolume": 49623
+        "avgHighPrice": 202,
+        "avgLowPrice": 169,
+        "highPriceVolume": 85422,
+        "lowPriceVolume": 79222
       }
     },
     {
@@ -3098,29 +3098,29 @@
       "lowalch": 66,
       "current": {
         "high": 10,
-        "low": 6,
-        "highTime": 1796645184,
-        "lowTime": 1796644972,
-        "highAgeSeconds": 89,
-        "lowAgeSeconds": 301
+        "low": 15,
+        "highTime": 1796694597,
+        "lowTime": 1796694594,
+        "highAgeSeconds": 54,
+        "lowAgeSeconds": 57
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 6,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 29
+        "avgHighPrice": 15,
+        "avgLowPrice": 15,
+        "highPriceVolume": 2,
+        "lowPriceVolume": 1
       },
       "1h": {
-        "avgHighPrice": 20,
-        "avgLowPrice": 14,
-        "highPriceVolume": 413,
-        "lowPriceVolume": 303
+        "avgHighPrice": 10,
+        "avgLowPrice": 2,
+        "highPriceVolume": 631,
+        "lowPriceVolume": 104
       },
       "24h": {
-        "avgHighPrice": 27,
-        "avgLowPrice": 12,
-        "highPriceVolume": 2006,
-        "lowPriceVolume": 14360
+        "avgHighPrice": 13,
+        "avgLowPrice": 8,
+        "highPriceVolume": 4648,
+        "lowPriceVolume": 9963
       }
     },
     {
@@ -3132,12 +3132,12 @@
       "highalch": 12,
       "lowalch": 8,
       "current": {
-        "high": 10685,
-        "low": 8001,
-        "highTime": 1796639693,
-        "lowTime": 1796640621,
-        "highAgeSeconds": 5580,
-        "lowAgeSeconds": 4652
+        "high": 11677,
+        "low": 8000,
+        "highTime": 1796692839,
+        "lowTime": 1796682930,
+        "highAgeSeconds": 1812,
+        "lowAgeSeconds": 11721
       },
       "5m": {
         "avgHighPrice": null,
@@ -3146,16 +3146,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 10685,
-        "avgLowPrice": 8001,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 1
+        "avgHighPrice": 11677,
+        "avgLowPrice": null,
+        "highPriceVolume": 2,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 10700,
-        "avgLowPrice": 9245,
-        "highPriceVolume": 97,
-        "lowPriceVolume": 6
+        "avgHighPrice": 10145,
+        "avgLowPrice": 8000,
+        "highPriceVolume": 89,
+        "lowPriceVolume": 17
       }
     },
     {
@@ -3202,12 +3202,12 @@
       "highalch": 12,
       "lowalch": 8,
       "current": {
-        "high": 7505,
+        "high": 12000,
         "low": 9623,
-        "highTime": 1796642125,
-        "lowTime": 1796645104,
-        "highAgeSeconds": 3148,
-        "lowAgeSeconds": 169
+        "highTime": 1796692857,
+        "lowTime": 1796690876,
+        "highAgeSeconds": 1794,
+        "lowAgeSeconds": 3775
       },
       "5m": {
         "avgHighPrice": null,
@@ -3216,16 +3216,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 8314,
-        "avgLowPrice": 4500,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 1
+        "avgHighPrice": 8647,
+        "avgLowPrice": null,
+        "highPriceVolume": 3,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 7956,
-        "avgLowPrice": 3625,
-        "highPriceVolume": 108,
-        "lowPriceVolume": 10
+        "avgHighPrice": 10183,
+        "avgLowPrice": 6596,
+        "highPriceVolume": 194,
+        "lowPriceVolume": 31
       }
     },
     {
@@ -3273,11 +3273,11 @@
       "lowalch": 4,
       "current": {
         "high": 3083,
-        "low": 2793,
+        "low": 2922,
         "highTime": 1796606619,
-        "lowTime": 1796641073,
-        "highAgeSeconds": 38654,
-        "lowAgeSeconds": 4200
+        "lowTime": 1796690849,
+        "highAgeSeconds": 88032,
+        "lowAgeSeconds": 3802
       },
       "5m": {
         "avgHighPrice": null,
@@ -3287,15 +3287,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": 2793,
+        "avgLowPrice": null,
         "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 2807,
-        "avgLowPrice": 2789,
-        "highPriceVolume": 482,
-        "lowPriceVolume": 322
+        "avgHighPrice": 3033,
+        "avgLowPrice": 2859,
+        "highPriceVolume": 11,
+        "lowPriceVolume": 24
       }
     },
     {
@@ -3307,30 +3307,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 697,
-        "low": 541,
-        "highTime": 1796644496,
-        "lowTime": 1796641454,
-        "highAgeSeconds": 777,
-        "lowAgeSeconds": 3819
+        "high": 1003,
+        "low": 869,
+        "highTime": 1796694588,
+        "lowTime": 1796693744,
+        "highAgeSeconds": 63,
+        "lowAgeSeconds": 907
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 1003,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 816,
-        "avgLowPrice": 799,
-        "highPriceVolume": 8,
-        "lowPriceVolume": 11
+        "avgHighPrice": 917,
+        "avgLowPrice": 673,
+        "highPriceVolume": 26,
+        "lowPriceVolume": 5
       },
       "24h": {
-        "avgHighPrice": 787,
-        "avgLowPrice": 691,
-        "highPriceVolume": 498,
-        "lowPriceVolume": 119
+        "avgHighPrice": 845,
+        "avgLowPrice": 704,
+        "highPriceVolume": 526,
+        "lowPriceVolume": 113
       }
     },
     {
@@ -3342,30 +3342,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 14,
-        "low": 11,
-        "highTime": 1796644981,
-        "lowTime": 1796645117,
-        "highAgeSeconds": 292,
-        "lowAgeSeconds": 156
+        "high": 9,
+        "low": 6,
+        "highTime": 1796694579,
+        "lowTime": 1796694107,
+        "highAgeSeconds": 72,
+        "lowAgeSeconds": 544
       },
       "5m": {
-        "avgHighPrice": 14,
-        "avgLowPrice": 11,
-        "highPriceVolume": 379,
-        "lowPriceVolume": 11
+        "avgHighPrice": 9,
+        "avgLowPrice": null,
+        "highPriceVolume": 58,
+        "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 15,
+        "avgHighPrice": 16,
         "avgLowPrice": 13,
-        "highPriceVolume": 437,
-        "lowPriceVolume": 4193
+        "highPriceVolume": 1729,
+        "lowPriceVolume": 1810
       },
       "24h": {
         "avgHighPrice": 15,
-        "avgLowPrice": 14,
-        "highPriceVolume": 72810,
-        "lowPriceVolume": 121141
+        "avgLowPrice": 11,
+        "highPriceVolume": 68348,
+        "lowPriceVolume": 214099
       }
     },
     {
@@ -3378,29 +3378,29 @@
       "lowalch": 6,
       "current": {
         "high": 616,
-        "low": 550,
-        "highTime": 1796644087,
-        "lowTime": 1796615684,
-        "highAgeSeconds": 1186,
-        "lowAgeSeconds": 29589
+        "low": 558,
+        "highTime": 1796694495,
+        "lowTime": 1796662424,
+        "highAgeSeconds": 156,
+        "lowAgeSeconds": 32227
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 616,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 2,
         "lowPriceVolume": 0
       },
       "1h": {
         "avgHighPrice": 616,
         "avgLowPrice": null,
-        "highPriceVolume": 5,
+        "highPriceVolume": 13,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 607,
-        "avgLowPrice": 550,
-        "highPriceVolume": 198,
-        "lowPriceVolume": 12
+        "avgHighPrice": 554,
+        "avgLowPrice": 545,
+        "highPriceVolume": 231,
+        "lowPriceVolume": 42
       }
     },
     {
@@ -3412,12 +3412,12 @@
       "highalch": 6,
       "lowalch": 4,
       "current": {
-        "high": 1697,
+        "high": 1695,
         "low": 1000,
-        "highTime": 1796644463,
-        "lowTime": 1796596329,
-        "highAgeSeconds": 810,
-        "lowAgeSeconds": 48944
+        "highTime": 1796694110,
+        "lowTime": 1796686286,
+        "highAgeSeconds": 541,
+        "lowAgeSeconds": 8365
       },
       "5m": {
         "avgHighPrice": null,
@@ -3426,16 +3426,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 1697,
-        "avgLowPrice": null,
-        "highPriceVolume": 6,
-        "lowPriceVolume": 0
+        "avgHighPrice": 1695,
+        "avgLowPrice": 1000,
+        "highPriceVolume": 8,
+        "lowPriceVolume": 4
       },
       "24h": {
-        "avgHighPrice": 1699,
-        "avgLowPrice": null,
-        "highPriceVolume": 262,
-        "lowPriceVolume": 0
+        "avgHighPrice": 1697,
+        "avgLowPrice": 1523,
+        "highPriceVolume": 342,
+        "lowPriceVolume": 4
       }
     },
     {
@@ -3447,12 +3447,12 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 32,
-        "low": 27,
-        "highTime": 1796644449,
-        "lowTime": 1796619541,
-        "highAgeSeconds": 824,
-        "lowAgeSeconds": 25732
+        "high": 18,
+        "low": 25,
+        "highTime": 1796694276,
+        "lowTime": 1796652298,
+        "highAgeSeconds": 375,
+        "lowAgeSeconds": 42353
       },
       "5m": {
         "avgHighPrice": null,
@@ -3461,16 +3461,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 32,
+        "avgHighPrice": 16,
         "avgLowPrice": null,
-        "highPriceVolume": 11,
+        "highPriceVolume": 17,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 18,
-        "avgLowPrice": 24,
-        "highPriceVolume": 53214,
-        "lowPriceVolume": 27507
+        "avgHighPrice": 32,
+        "avgLowPrice": 21,
+        "highPriceVolume": 1507,
+        "lowPriceVolume": 39898
       }
     },
     {
@@ -3483,29 +3483,29 @@
       "lowalch": 4,
       "current": {
         "high": 93,
-        "low": 90,
-        "highTime": 1796645207,
-        "lowTime": 1796641744,
-        "highAgeSeconds": 66,
-        "lowAgeSeconds": 3529
+        "low": 92,
+        "highTime": 1796694591,
+        "lowTime": 1796692340,
+        "highAgeSeconds": 60,
+        "lowAgeSeconds": 2311
       },
       "5m": {
         "avgHighPrice": 93,
         "avgLowPrice": null,
-        "highPriceVolume": 3,
+        "highPriceVolume": 12,
         "lowPriceVolume": 0
       },
       "1h": {
         "avgHighPrice": 93,
         "avgLowPrice": 90,
-        "highPriceVolume": 588,
-        "lowPriceVolume": 1668
+        "highPriceVolume": 15448,
+        "lowPriceVolume": 70
       },
       "24h": {
         "avgHighPrice": 93,
-        "avgLowPrice": 83,
-        "highPriceVolume": 146799,
-        "lowPriceVolume": 4576
+        "avgLowPrice": 90,
+        "highPriceVolume": 107278,
+        "lowPriceVolume": 17064
       }
     },
     {
@@ -3518,29 +3518,29 @@
       "lowalch": 1,
       "current": {
         "high": 20,
-        "low": 18,
-        "highTime": 1796644862,
-        "lowTime": 1796642036,
-        "highAgeSeconds": 411,
-        "lowAgeSeconds": 3237
+        "low": 19,
+        "highTime": 1796694584,
+        "lowTime": 1796694529,
+        "highAgeSeconds": 67,
+        "lowAgeSeconds": 122
       },
       "5m": {
         "avgHighPrice": 20,
-        "avgLowPrice": null,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 0
+        "avgLowPrice": 19,
+        "highPriceVolume": 32,
+        "lowPriceVolume": 3
       },
       "1h": {
-        "avgHighPrice": 19,
-        "avgLowPrice": 18,
-        "highPriceVolume": 21,
-        "lowPriceVolume": 292
+        "avgHighPrice": 20,
+        "avgLowPrice": 19,
+        "highPriceVolume": 27035,
+        "lowPriceVolume": 26635
       },
       "24h": {
-        "avgHighPrice": 22,
+        "avgHighPrice": 20,
         "avgLowPrice": 19,
-        "highPriceVolume": 206460,
-        "lowPriceVolume": 4424
+        "highPriceVolume": 299903,
+        "lowPriceVolume": 30039
       }
     },
     {
@@ -3552,30 +3552,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 44,
-        "low": 43,
-        "highTime": 1796644628,
-        "lowTime": 1796645135,
-        "highAgeSeconds": 645,
-        "lowAgeSeconds": 138
+        "high": 49,
+        "low": 42,
+        "highTime": 1796694340,
+        "lowTime": 1796694580,
+        "highAgeSeconds": 311,
+        "lowAgeSeconds": 71
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 43,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 1464
+        "avgHighPrice": 49,
+        "avgLowPrice": 42,
+        "highPriceVolume": 200,
+        "lowPriceVolume": 269
       },
       "1h": {
-        "avgHighPrice": 44,
-        "avgLowPrice": 44,
-        "highPriceVolume": 3418,
-        "lowPriceVolume": 13000
+        "avgHighPrice": 47,
+        "avgLowPrice": 43,
+        "highPriceVolume": 2259,
+        "lowPriceVolume": 9836
       },
       "24h": {
-        "avgHighPrice": 50,
-        "avgLowPrice": 43,
-        "highPriceVolume": 145914,
-        "lowPriceVolume": 235580
+        "avgHighPrice": 52,
+        "avgLowPrice": 44,
+        "highPriceVolume": 208159,
+        "lowPriceVolume": 297681
       }
     },
     {
@@ -3589,28 +3589,28 @@
       "current": {
         "high": 42,
         "low": 10,
-        "highTime": 1796644803,
-        "lowTime": 1796641720,
-        "highAgeSeconds": 470,
-        "lowAgeSeconds": 3553
+        "highTime": 1796693679,
+        "lowTime": 1796694193,
+        "highAgeSeconds": 972,
+        "lowAgeSeconds": 458
       },
       "5m": {
-        "avgHighPrice": 42,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 10,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 10,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 105
+        "avgHighPrice": 42,
+        "avgLowPrice": 12,
+        "highPriceVolume": 212,
+        "lowPriceVolume": 42
       },
       "24h": {
-        "avgHighPrice": 13,
-        "avgLowPrice": 6,
-        "highPriceVolume": 2074,
-        "lowPriceVolume": 7112
+        "avgHighPrice": 15,
+        "avgLowPrice": 5,
+        "highPriceVolume": 3491,
+        "lowPriceVolume": 7172
       }
     },
     {
@@ -3622,30 +3622,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 4,
-        "low": 3,
-        "highTime": 1796645195,
-        "lowTime": 1796644299,
-        "highAgeSeconds": 78,
-        "lowAgeSeconds": 974
+        "high": 2,
+        "low": 1,
+        "highTime": 1796694456,
+        "lowTime": 1796694478,
+        "highAgeSeconds": 195,
+        "lowAgeSeconds": 173
       },
       "5m": {
-        "avgHighPrice": 4,
-        "avgLowPrice": null,
-        "highPriceVolume": 1319,
-        "lowPriceVolume": 0
+        "avgHighPrice": 2,
+        "avgLowPrice": 1,
+        "highPriceVolume": 2160,
+        "lowPriceVolume": 432
       },
       "1h": {
-        "avgHighPrice": 4,
-        "avgLowPrice": 3,
-        "highPriceVolume": 18457,
-        "lowPriceVolume": 3833
+        "avgHighPrice": 2,
+        "avgLowPrice": 1,
+        "highPriceVolume": 16811,
+        "lowPriceVolume": 10157
       },
       "24h": {
-        "avgHighPrice": 4,
+        "avgHighPrice": 3,
         "avgLowPrice": 2,
-        "highPriceVolume": 512176,
-        "lowPriceVolume": 291596
+        "highPriceVolume": 551807,
+        "lowPriceVolume": 210440
       }
     },
     {
@@ -3657,12 +3657,12 @@
       "highalch": 4,
       "lowalch": 3,
       "current": {
-        "high": 250,
+        "high": 188,
         "low": 209,
-        "highTime": 1796631658,
-        "lowTime": 1796618757,
-        "highAgeSeconds": 13615,
-        "lowAgeSeconds": 26516
+        "highTime": 1796688820,
+        "lowTime": 1796681416,
+        "highAgeSeconds": 5831,
+        "lowAgeSeconds": 13235
       },
       "5m": {
         "avgHighPrice": null,
@@ -3677,10 +3677,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 339,
-        "avgLowPrice": 231,
-        "highPriceVolume": 137,
-        "lowPriceVolume": 553
+        "avgHighPrice": 190,
+        "avgLowPrice": 184,
+        "highPriceVolume": 1690,
+        "lowPriceVolume": 734
       }
     },
     {
@@ -3692,30 +3692,30 @@
       "highalch": 4,
       "lowalch": 3,
       "current": {
-        "high": 271,
-        "low": 250,
-        "highTime": 1796642901,
-        "lowTime": 1796640715,
-        "highAgeSeconds": 2372,
-        "lowAgeSeconds": 4558
+        "high": 272,
+        "low": 262,
+        "highTime": 1796694579,
+        "lowTime": 1796693080,
+        "highAgeSeconds": 72,
+        "lowAgeSeconds": 1571
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 272,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 700,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 267,
-        "avgLowPrice": 229,
-        "highPriceVolume": 265,
-        "lowPriceVolume": 6
+        "avgHighPrice": 271,
+        "avgLowPrice": 258,
+        "highPriceVolume": 335,
+        "lowPriceVolume": 55
       },
       "24h": {
-        "avgHighPrice": 258,
-        "avgLowPrice": 229,
-        "highPriceVolume": 18986,
-        "lowPriceVolume": 4872
+        "avgHighPrice": 265,
+        "avgLowPrice": 210,
+        "highPriceVolume": 17320,
+        "lowPriceVolume": 6697
       }
     },
     {
@@ -3727,12 +3727,12 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 920,
-        "low": 409,
-        "highTime": 1796644472,
-        "lowTime": 1796641008,
-        "highAgeSeconds": 801,
-        "lowAgeSeconds": 4265
+        "high": 824,
+        "low": 375,
+        "highTime": 1796694266,
+        "lowTime": 1796690245,
+        "highAgeSeconds": 385,
+        "lowAgeSeconds": 4406
       },
       "5m": {
         "avgHighPrice": null,
@@ -3741,16 +3741,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 907,
-        "avgLowPrice": 422,
-        "highPriceVolume": 9,
-        "lowPriceVolume": 37
+        "avgHighPrice": 824,
+        "avgLowPrice": null,
+        "highPriceVolume": 14,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 943,
-        "avgLowPrice": 431,
-        "highPriceVolume": 790,
-        "lowPriceVolume": 92
+        "avgHighPrice": 894,
+        "avgLowPrice": 424,
+        "highPriceVolume": 785,
+        "lowPriceVolume": 105
       }
     },
     {
@@ -3762,30 +3762,30 @@
       "highalch": 6,
       "lowalch": 4,
       "current": {
-        "high": 95,
+        "high": 110,
         "low": 90,
-        "highTime": 1796602922,
-        "lowTime": 1796642410,
-        "highAgeSeconds": 42351,
-        "lowAgeSeconds": 2863
+        "highTime": 1796677101,
+        "lowTime": 1796694378,
+        "highAgeSeconds": 17550,
+        "lowAgeSeconds": 273
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 90,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 9
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 90,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 71
       },
       "24h": {
-        "avgHighPrice": 119,
-        "avgLowPrice": 90,
-        "highPriceVolume": 230,
-        "lowPriceVolume": 137
+        "avgHighPrice": 101,
+        "avgLowPrice": 94,
+        "highPriceVolume": 40,
+        "lowPriceVolume": 1988
       }
     },
     {
@@ -3797,12 +3797,12 @@
       "highalch": 6,
       "lowalch": 4,
       "current": {
-        "high": 90,
-        "low": 86,
-        "highTime": 1796636227,
-        "lowTime": 1796636939,
-        "highAgeSeconds": 9046,
-        "lowAgeSeconds": 8334
+        "high": 94,
+        "low": 94,
+        "highTime": 1796651290,
+        "lowTime": 1796694287,
+        "highAgeSeconds": 43361,
+        "lowAgeSeconds": 364
       },
       "5m": {
         "avgHighPrice": null,
@@ -3812,15 +3812,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 94,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 318
       },
       "24h": {
-        "avgHighPrice": 4,
-        "avgLowPrice": 2,
-        "highPriceVolume": 9,
-        "lowPriceVolume": 634
+        "avgHighPrice": 76,
+        "avgLowPrice": 43,
+        "highPriceVolume": 1189,
+        "lowPriceVolume": 722
       }
     },
     {
@@ -3835,9 +3835,9 @@
         "high": 2054,
         "low": 2054,
         "highTime": 1796628305,
-        "lowTime": 1796641148,
-        "highAgeSeconds": 16968,
-        "lowAgeSeconds": 4125
+        "lowTime": 1796679362,
+        "highAgeSeconds": 66346,
+        "lowAgeSeconds": 15289
       },
       "5m": {
         "avgHighPrice": null,
@@ -3847,15 +3847,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": 2054,
+        "avgLowPrice": null,
         "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 1675,
+        "avgHighPrice": 1855,
         "avgLowPrice": 1633,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 8
+        "highPriceVolume": 1,
+        "lowPriceVolume": 5
       }
     },
     {
@@ -3870,9 +3870,9 @@
         "high": 5819,
         "low": 5139,
         "highTime": 1796632644,
-        "lowTime": 1796626548,
-        "highAgeSeconds": 12629,
-        "lowAgeSeconds": 18725
+        "lowTime": 1796693080,
+        "highAgeSeconds": 62007,
+        "lowAgeSeconds": 1571
       },
       "5m": {
         "avgHighPrice": null,
@@ -3887,10 +3887,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 6315,
+        "avgHighPrice": null,
         "avgLowPrice": 5139,
-        "highPriceVolume": 131,
-        "lowPriceVolume": 60
+        "highPriceVolume": 0,
+        "lowPriceVolume": 38
       }
     },
     {
@@ -3902,30 +3902,30 @@
       "highalch": 45,
       "lowalch": 30,
       "current": {
-        "high": 2200,
-        "low": 2704,
-        "highTime": 1796644895,
-        "lowTime": 1796645026,
-        "highAgeSeconds": 378,
-        "lowAgeSeconds": 247
+        "high": 2450,
+        "low": 2121,
+        "highTime": 1796687461,
+        "lowTime": 1796694263,
+        "highAgeSeconds": 7190,
+        "lowAgeSeconds": 388
       },
       "5m": {
-        "avgHighPrice": 2200,
-        "avgLowPrice": 2704,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 1
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 1925,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 103
+        "avgHighPrice": 2427,
+        "avgLowPrice": 1943,
+        "highPriceVolume": 101,
+        "lowPriceVolume": 84
       },
       "24h": {
-        "avgHighPrice": 1969,
-        "avgLowPrice": 1901,
-        "highPriceVolume": 773,
-        "lowPriceVolume": 5754
+        "avgHighPrice": 2162,
+        "avgLowPrice": 1936,
+        "highPriceVolume": 561,
+        "lowPriceVolume": 7177
       }
     },
     {
@@ -3937,30 +3937,30 @@
       "highalch": 68,
       "lowalch": 45,
       "current": {
-        "high": 4000,
-        "low": 3856,
-        "highTime": 1796644653,
-        "lowTime": 1796644867,
-        "highAgeSeconds": 620,
-        "lowAgeSeconds": 406
+        "high": 4016,
+        "low": 3858,
+        "highTime": 1796693693,
+        "lowTime": 1796694595,
+        "highAgeSeconds": 958,
+        "lowAgeSeconds": 56
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": 3856,
+        "avgLowPrice": 3858,
         "highPriceVolume": 0,
-        "lowPriceVolume": 2
+        "lowPriceVolume": 5
       },
       "1h": {
-        "avgHighPrice": 4000,
-        "avgLowPrice": 3855,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 86
+        "avgHighPrice": null,
+        "avgLowPrice": 3857,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 111
       },
       "24h": {
-        "avgHighPrice": 3988,
-        "avgLowPrice": 3813,
-        "highPriceVolume": 1357,
-        "lowPriceVolume": 8995
+        "avgHighPrice": 4060,
+        "avgLowPrice": 3819,
+        "highPriceVolume": 541,
+        "lowPriceVolume": 8329
       }
     },
     {
@@ -3972,30 +3972,30 @@
       "highalch": 91,
       "lowalch": 60,
       "current": {
-        "high": 5990,
-        "low": 5901,
-        "highTime": 1796645184,
-        "lowTime": 1796645203,
-        "highAgeSeconds": 89,
+        "high": 5914,
+        "low": 5900,
+        "highTime": 1796694530,
+        "lowTime": 1796694581,
+        "highAgeSeconds": 121,
         "lowAgeSeconds": 70
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 5901,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 346
+        "avgHighPrice": 5913,
+        "avgLowPrice": 5900,
+        "highPriceVolume": 350,
+        "lowPriceVolume": 1004
       },
       "1h": {
-        "avgHighPrice": 5990,
-        "avgLowPrice": 5922,
-        "highPriceVolume": 77,
-        "lowPriceVolume": 19891
+        "avgHighPrice": 5978,
+        "avgLowPrice": 5920,
+        "highPriceVolume": 3256,
+        "lowPriceVolume": 6157
       },
       "24h": {
-        "avgHighPrice": 5845,
-        "avgLowPrice": 5841,
-        "highPriceVolume": 68818,
-        "lowPriceVolume": 221672
+        "avgHighPrice": 5886,
+        "avgLowPrice": 5860,
+        "highPriceVolume": 51873,
+        "lowPriceVolume": 301724
       }
     },
     {
@@ -4007,30 +4007,30 @@
       "highalch": 114,
       "lowalch": 76,
       "current": {
-        "high": 8227,
-        "low": 8193,
-        "highTime": 1796645213,
-        "lowTime": 1796645180,
-        "highAgeSeconds": 60,
-        "lowAgeSeconds": 93
+        "high": 8100,
+        "low": 8098,
+        "highTime": 1796694597,
+        "lowTime": 1796694579,
+        "highAgeSeconds": 54,
+        "lowAgeSeconds": 72
       },
       "5m": {
-        "avgHighPrice": 8199,
-        "avgLowPrice": 8043,
-        "highPriceVolume": 2007,
-        "lowPriceVolume": 259
+        "avgHighPrice": 8109,
+        "avgLowPrice": 8100,
+        "highPriceVolume": 1992,
+        "lowPriceVolume": 585
       },
       "1h": {
-        "avgHighPrice": 8221,
-        "avgLowPrice": 8058,
-        "highPriceVolume": 27821,
-        "lowPriceVolume": 12008
+        "avgHighPrice": 8113,
+        "avgLowPrice": 7997,
+        "highPriceVolume": 43546,
+        "lowPriceVolume": 7882
       },
       "24h": {
-        "avgHighPrice": 8023,
-        "avgLowPrice": 7939,
-        "highPriceVolume": 894873,
-        "lowPriceVolume": 249966
+        "avgHighPrice": 8170,
+        "avgLowPrice": 8069,
+        "highPriceVolume": 951097,
+        "lowPriceVolume": 293761
       }
     },
     {
@@ -4042,30 +4042,30 @@
       "highalch": 90,
       "lowalch": 60,
       "current": {
-        "high": 13990,
-        "low": 13264,
-        "highTime": 1796642539,
-        "lowTime": 1796640593,
-        "highAgeSeconds": 2734,
-        "lowAgeSeconds": 4680
+        "high": 13890,
+        "low": 13112,
+        "highTime": 1796694359,
+        "lowTime": 1796694296,
+        "highAgeSeconds": 292,
+        "lowAgeSeconds": 355
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 13890,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 14221,
-        "avgLowPrice": 13264,
+        "avgHighPrice": 13890,
+        "avgLowPrice": 13112,
         "highPriceVolume": 1,
-        "lowPriceVolume": 2
+        "lowPriceVolume": 34
       },
       "24h": {
-        "avgHighPrice": 14143,
-        "avgLowPrice": 13694,
-        "highPriceVolume": 1466,
-        "lowPriceVolume": 458
+        "avgHighPrice": 14225,
+        "avgLowPrice": 13700,
+        "highPriceVolume": 1675,
+        "lowPriceVolume": 778
       }
     },
     {
@@ -4077,12 +4077,12 @@
       "highalch": 120,
       "lowalch": 80,
       "current": {
-        "high": 26942,
+        "high": 27000,
         "low": 26500,
-        "highTime": 1796628421,
-        "lowTime": 1796637770,
-        "highAgeSeconds": 16852,
-        "lowAgeSeconds": 7503
+        "highTime": 1796688356,
+        "lowTime": 1796692658,
+        "highAgeSeconds": 6295,
+        "lowAgeSeconds": 1993
       },
       "5m": {
         "avgHighPrice": null,
@@ -4091,16 +4091,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 27180,
         "avgLowPrice": 26500,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "highPriceVolume": 101,
+        "lowPriceVolume": 8
       },
       "24h": {
-        "avgHighPrice": 28152,
-        "avgLowPrice": 27089,
-        "highPriceVolume": 179,
-        "lowPriceVolume": 53
+        "avgHighPrice": 28492,
+        "avgLowPrice": 26515,
+        "highPriceVolume": 1058,
+        "lowPriceVolume": 315
       }
     },
     {
@@ -4112,12 +4112,12 @@
       "highalch": 150,
       "lowalch": 100,
       "current": {
-        "high": 40300,
-        "low": 38500,
-        "highTime": 1796643550,
-        "lowTime": 1796638470,
-        "highAgeSeconds": 1723,
-        "lowAgeSeconds": 6803
+        "high": 38299,
+        "low": 38506,
+        "highTime": 1796688364,
+        "lowTime": 1796692810,
+        "highAgeSeconds": 6287,
+        "lowAgeSeconds": 1841
       },
       "5m": {
         "avgHighPrice": null,
@@ -4126,16 +4126,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 40295,
-        "avgLowPrice": 38500,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 2
+        "avgHighPrice": 40193,
+        "avgLowPrice": 38505,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 97
       },
       "24h": {
-        "avgHighPrice": 41691,
-        "avgLowPrice": 39925,
-        "highPriceVolume": 2253,
-        "lowPriceVolume": 774
+        "avgHighPrice": 40560,
+        "avgLowPrice": 39290,
+        "highPriceVolume": 337,
+        "lowPriceVolume": 1233
       }
     },
     {
@@ -4147,30 +4147,30 @@
       "highalch": 180,
       "lowalch": 120,
       "current": {
-        "high": 53976,
-        "low": 52595,
-        "highTime": 1796644660,
-        "lowTime": 1796644785,
-        "highAgeSeconds": 613,
-        "lowAgeSeconds": 488
+        "high": 53073,
+        "low": 52001,
+        "highTime": 1796694595,
+        "lowTime": 1796694545,
+        "highAgeSeconds": 56,
+        "lowAgeSeconds": 106
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 53223,
+        "avgLowPrice": 52000,
+        "highPriceVolume": 115,
+        "lowPriceVolume": 179
       },
       "1h": {
-        "avgHighPrice": 52887,
-        "avgLowPrice": 52649,
-        "highPriceVolume": 473,
-        "lowPriceVolume": 1577
+        "avgHighPrice": 52917,
+        "avgLowPrice": 51733,
+        "highPriceVolume": 4195,
+        "lowPriceVolume": 120
       },
       "24h": {
-        "avgHighPrice": 54379,
-        "avgLowPrice": 53221,
-        "highPriceVolume": 63774,
-        "lowPriceVolume": 23040
+        "avgHighPrice": 54446,
+        "avgLowPrice": 53335,
+        "highPriceVolume": 51873,
+        "lowPriceVolume": 21504
       }
     },
     {
@@ -4182,30 +4182,30 @@
       "highalch": 18,
       "lowalch": 12,
       "current": {
-        "high": 531,
+        "high": 567,
         "low": 557,
-        "highTime": 1796644780,
-        "lowTime": 1796619616,
-        "highAgeSeconds": 493,
-        "lowAgeSeconds": 25657
+        "highTime": 1796694336,
+        "lowTime": 1796667085,
+        "highAgeSeconds": 315,
+        "lowAgeSeconds": 27566
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 567,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 567,
+        "avgHighPrice": 560,
         "avgLowPrice": null,
-        "highPriceVolume": 12,
+        "highPriceVolume": 18,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 536,
-        "avgLowPrice": 386,
-        "highPriceVolume": 454,
-        "lowPriceVolume": 29
+        "avgHighPrice": 560,
+        "avgLowPrice": 402,
+        "highPriceVolume": 513,
+        "lowPriceVolume": 20
       }
     },
     {
@@ -4221,8 +4221,8 @@
         "low": 2,
         "highTime": 1796477391,
         "lowTime": 1794951891,
-        "highAgeSeconds": 167882,
-        "lowAgeSeconds": 1693382
+        "highAgeSeconds": 217260,
+        "lowAgeSeconds": 1742760
       },
       "5m": {
         "avgHighPrice": null,
@@ -4237,9 +4237,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 665,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 29,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       }
     },
@@ -4253,11 +4253,11 @@
       "lowalch": 34,
       "current": {
         "high": 20000,
-        "low": 429,
+        "low": 64,
         "highTime": 1796477457,
-        "lowTime": 1794841720,
-        "highAgeSeconds": 167816,
-        "lowAgeSeconds": 1803553
+        "lowTime": 1796669752,
+        "highAgeSeconds": 217194,
+        "lowAgeSeconds": 24899
       },
       "5m": {
         "avgHighPrice": null,
@@ -4272,9 +4272,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 622,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 35,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       }
     },
@@ -4291,8 +4291,8 @@
         "low": 200,
         "highTime": 1795921362,
         "lowTime": 1796614265,
-        "highAgeSeconds": 723911,
-        "lowAgeSeconds": 31008
+        "highAgeSeconds": 773289,
+        "lowAgeSeconds": 80386
       },
       "5m": {
         "avgHighPrice": null,
@@ -4310,7 +4310,7 @@
         "avgHighPrice": null,
         "avgLowPrice": 255,
         "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 8
       }
     },
     {
@@ -4324,10 +4324,10 @@
       "current": {
         "high": 200,
         "low": 150,
-        "highTime": 1796555898,
-        "lowTime": 1796607364,
-        "highAgeSeconds": 89375,
-        "lowAgeSeconds": 37909
+        "highTime": 1796685645,
+        "lowTime": 1796693991,
+        "highAgeSeconds": 9006,
+        "lowAgeSeconds": 660
       },
       "5m": {
         "avgHighPrice": null,
@@ -4336,16 +4336,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 200,
+        "avgLowPrice": 150,
+        "highPriceVolume": 3,
+        "lowPriceVolume": 2
       },
       "24h": {
         "avgHighPrice": 200,
         "avgLowPrice": 150,
         "highPriceVolume": 1,
-        "lowPriceVolume": 365
+        "lowPriceVolume": 19
       }
     },
     {
@@ -4361,8 +4361,8 @@
         "low": 150,
         "highTime": 1796555867,
         "lowTime": 1796594879,
-        "highAgeSeconds": 89406,
-        "lowAgeSeconds": 50394
+        "highAgeSeconds": 138784,
+        "lowAgeSeconds": 99772
       },
       "5m": {
         "avgHighPrice": null,
@@ -4377,10 +4377,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 370,
+        "avgLowPrice": 150,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 67
       }
     },
     {
@@ -4395,9 +4395,9 @@
         "high": 227,
         "low": 67,
         "highTime": 1796619783,
-        "lowTime": 1796639817,
-        "highAgeSeconds": 25490,
-        "lowAgeSeconds": 5456
+        "lowTime": 1796664649,
+        "highAgeSeconds": 74868,
+        "lowAgeSeconds": 30002
       },
       "5m": {
         "avgHighPrice": null,
@@ -4407,15 +4407,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": 67,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 10
-      },
-      "24h": {
-        "avgHighPrice": null,
         "avgLowPrice": null,
         "highPriceVolume": 0,
         "lowPriceVolume": 0
+      },
+      "24h": {
+        "avgHighPrice": 2000,
+        "avgLowPrice": 67,
+        "highPriceVolume": 3,
+        "lowPriceVolume": 5
       }
     },
     {
@@ -4431,8 +4431,8 @@
         "low": 336,
         "highTime": 1796477511,
         "lowTime": 1794823974,
-        "highAgeSeconds": 167762,
-        "lowAgeSeconds": 1821299
+        "highAgeSeconds": 217140,
+        "lowAgeSeconds": 1870677
       },
       "5m": {
         "avgHighPrice": null,
@@ -4447,9 +4447,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 2532,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 4,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       }
     },
@@ -4466,8 +4466,8 @@
         "low": 216,
         "highTime": 1796154814,
         "lowTime": 1794823725,
-        "highAgeSeconds": 490459,
-        "lowAgeSeconds": 1821548
+        "highAgeSeconds": 539837,
+        "lowAgeSeconds": 1870926
       },
       "5m": {
         "avgHighPrice": null,
@@ -4501,8 +4501,8 @@
         "low": 19000,
         "highTime": 1796488647,
         "lowTime": 1789385747,
-        "highAgeSeconds": 156626,
-        "lowAgeSeconds": 7259526
+        "highAgeSeconds": 206004,
+        "lowAgeSeconds": 7308904
       },
       "5m": {
         "avgHighPrice": null,
@@ -4517,9 +4517,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 1565,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 31,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       }
     },
@@ -4536,113 +4536,8 @@
         "low": 250,
         "highTime": 1795988940,
         "lowTime": 1796607355,
-        "highAgeSeconds": 656333,
-        "lowAgeSeconds": 37918
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "24h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      }
-    },
-    {
-      "id": 2221,
-      "name": "Premade t'd batta",
-      "members": true,
-      "buyLimit": 6000,
-      "value": 120,
-      "highalch": 72,
-      "lowalch": 48,
-      "current": {
-        "high": 20000,
-        "low": 1,
-        "highTime": 1796602556,
-        "lowTime": 1795707136,
-        "highAgeSeconds": 42717,
-        "lowAgeSeconds": 938137
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "24h": {
-        "avgHighPrice": 41,
-        "avgLowPrice": null,
-        "highPriceVolume": 3,
-        "lowPriceVolume": 0
-      }
-    },
-    {
-      "id": 2243,
-      "name": "Premade t'd crunch",
-      "members": true,
-      "buyLimit": 6000,
-      "value": 85,
-      "highalch": 51,
-      "lowalch": 34,
-      "current": {
-        "high": 722,
-        "low": 1,
-        "highTime": 1796644797,
-        "lowTime": 1796311020,
-        "highAgeSeconds": 476,
-        "lowAgeSeconds": 334253
-      },
-      "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
-      },
-      "1h": {
-        "avgHighPrice": 722,
-        "avgLowPrice": null,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 0
-      },
-      "24h": {
-        "avgHighPrice": 713,
-        "avgLowPrice": null,
-        "highPriceVolume": 27,
-        "lowPriceVolume": 0
-      }
-    },
-    {
-      "id": 2231,
-      "name": "Premade ttl",
-      "members": true,
-      "buyLimit": 6000,
-      "value": 160,
-      "highalch": 96,
-      "lowalch": 64,
-      "current": {
-        "high": 1000,
-        "low": 100,
-        "highTime": 1795375019,
-        "lowTime": 1796614260,
-        "highAgeSeconds": 1270254,
-        "lowAgeSeconds": 31013
+        "highAgeSeconds": 705711,
+        "lowAgeSeconds": 87296
       },
       "5m": {
         "avgHighPrice": null,
@@ -4660,7 +4555,112 @@
         "avgHighPrice": null,
         "avgLowPrice": 250,
         "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 12
+      }
+    },
+    {
+      "id": 2221,
+      "name": "Premade t'd batta",
+      "members": true,
+      "buyLimit": 6000,
+      "value": 120,
+      "highalch": 72,
+      "lowalch": 48,
+      "current": {
+        "high": 20000,
+        "low": 1,
+        "highTime": 1796602556,
+        "lowTime": 1795707136,
+        "highAgeSeconds": 92095,
+        "lowAgeSeconds": 987515
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "24h": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      }
+    },
+    {
+      "id": 2243,
+      "name": "Premade t'd crunch",
+      "members": true,
+      "buyLimit": 6000,
+      "value": 85,
+      "highalch": 51,
+      "lowalch": 34,
+      "current": {
+        "high": 722,
+        "low": 1,
+        "highTime": 1796687394,
+        "lowTime": 1796311020,
+        "highAgeSeconds": 7257,
+        "lowAgeSeconds": 383631
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": 471,
+        "avgLowPrice": null,
+        "highPriceVolume": 2,
+        "lowPriceVolume": 0
+      },
+      "24h": {
+        "avgHighPrice": 720,
+        "avgLowPrice": null,
+        "highPriceVolume": 30,
+        "lowPriceVolume": 0
+      }
+    },
+    {
+      "id": 2231,
+      "name": "Premade ttl",
+      "members": true,
+      "buyLimit": 6000,
+      "value": 160,
+      "highalch": 96,
+      "lowalch": 64,
+      "current": {
+        "high": 1000,
+        "low": 100,
+        "highTime": 1795375019,
+        "lowTime": 1796681136,
+        "highAgeSeconds": 1319632,
+        "lowAgeSeconds": 13515
+      },
+      "5m": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "1h": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
+      },
+      "24h": {
+        "avgHighPrice": null,
+        "avgLowPrice": null,
+        "highPriceVolume": 0,
+        "lowPriceVolume": 0
       }
     },
     {
@@ -4676,8 +4676,8 @@
         "low": 67,
         "highTime": 1796478553,
         "lowTime": 1796614262,
-        "highAgeSeconds": 166720,
-        "lowAgeSeconds": 31011
+        "highAgeSeconds": 216098,
+        "lowAgeSeconds": 80389
       },
       "5m": {
         "avgHighPrice": null,
@@ -4692,9 +4692,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 1219,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 1,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       }
     },
@@ -4711,8 +4711,8 @@
         "low": 49,
         "highTime": 1796586786,
         "lowTime": 1793770105,
-        "highAgeSeconds": 58487,
-        "lowAgeSeconds": 2875168
+        "highAgeSeconds": 107865,
+        "lowAgeSeconds": 2924546
       },
       "5m": {
         "avgHighPrice": null,
@@ -4727,9 +4727,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 4000,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       }
     },
@@ -4746,8 +4746,8 @@
         "low": 344,
         "highTime": 1795374914,
         "lowTime": 1794784685,
-        "highAgeSeconds": 1270359,
-        "lowAgeSeconds": 1860588
+        "highAgeSeconds": 1319737,
+        "lowAgeSeconds": 1909966
       },
       "5m": {
         "avgHighPrice": null,
@@ -4781,8 +4781,8 @@
         "low": 368,
         "highTime": 1795375143,
         "lowTime": 1794841767,
-        "highAgeSeconds": 1270130,
-        "lowAgeSeconds": 1803506
+        "highAgeSeconds": 1319508,
+        "lowAgeSeconds": 1852884
       },
       "5m": {
         "avgHighPrice": null,
@@ -4816,8 +4816,8 @@
         "low": 150,
         "highTime": 1796555918,
         "lowTime": 1796607376,
-        "highAgeSeconds": 89355,
-        "lowAgeSeconds": 37897
+        "highAgeSeconds": 138733,
+        "lowAgeSeconds": 87275
       },
       "5m": {
         "avgHighPrice": null,
@@ -4832,9 +4832,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 250,
         "avgLowPrice": 150,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 1
       }
     },
@@ -4851,8 +4851,8 @@
         "low": 559,
         "highTime": 1796227537,
         "lowTime": 1796614375,
-        "highAgeSeconds": 417736,
-        "lowAgeSeconds": 30898
+        "highAgeSeconds": 467114,
+        "lowAgeSeconds": 80276
       },
       "5m": {
         "avgHighPrice": null,
@@ -4883,29 +4883,29 @@
       "lowalch": 2,
       "current": {
         "high": 370,
-        "low": 29,
-        "highTime": 1796641747,
-        "lowTime": 1796644764,
-        "highAgeSeconds": 3526,
-        "lowAgeSeconds": 509
+        "low": 14,
+        "highTime": 1796694532,
+        "lowTime": 1796693793,
+        "highAgeSeconds": 119,
+        "lowAgeSeconds": 858
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 370,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 2,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 135,
-        "avgLowPrice": 17,
-        "highPriceVolume": 3,
-        "lowPriceVolume": 5
+        "avgHighPrice": 312,
+        "avgLowPrice": 19,
+        "highPriceVolume": 6,
+        "lowPriceVolume": 4
       },
       "24h": {
-        "avgHighPrice": 28,
-        "avgLowPrice": 14,
-        "highPriceVolume": 105,
-        "lowPriceVolume": 94
+        "avgHighPrice": 40,
+        "avgLowPrice": 15,
+        "highPriceVolume": 119,
+        "lowPriceVolume": 239
       }
     },
     {
@@ -4917,30 +4917,30 @@
       "highalch": 3,
       "lowalch": 2,
       "current": {
-        "high": 45,
+        "high": 500,
         "low": 30,
-        "highTime": 1796644235,
-        "lowTime": 1796644768,
-        "highAgeSeconds": 1038,
-        "lowAgeSeconds": 505
+        "highTime": 1796694546,
+        "lowTime": 1796693785,
+        "highAgeSeconds": 105,
+        "lowAgeSeconds": 866
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 500,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 2,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 104,
+        "avgHighPrice": 219,
         "avgLowPrice": 30,
-        "highPriceVolume": 4,
-        "lowPriceVolume": 3
+        "highPriceVolume": 6,
+        "lowPriceVolume": 5
       },
       "24h": {
-        "avgHighPrice": 88,
-        "avgLowPrice": 42,
-        "highPriceVolume": 77,
-        "lowPriceVolume": 75
+        "avgHighPrice": 74,
+        "avgLowPrice": 35,
+        "highPriceVolume": 118,
+        "lowPriceVolume": 86
       }
     },
     {
@@ -4952,30 +4952,30 @@
       "highalch": 45000,
       "lowalch": 30000,
       "current": {
-        "high": 16321659,
-        "low": 16156827,
-        "highTime": 1796644804,
-        "lowTime": 1796645054,
-        "highAgeSeconds": 469,
-        "lowAgeSeconds": 219
+        "high": 16657711,
+        "low": 16355138,
+        "highTime": 1796694574,
+        "lowTime": 1796694206,
+        "highAgeSeconds": 77,
+        "lowAgeSeconds": 445
       },
       "5m": {
-        "avgHighPrice": 16321659,
-        "avgLowPrice": 16156827,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 1
+        "avgHighPrice": 16547256,
+        "avgLowPrice": null,
+        "highPriceVolume": 6,
+        "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 16264313,
-        "avgLowPrice": 15873909,
-        "highPriceVolume": 21,
-        "lowPriceVolume": 9
+        "avgHighPrice": 16536759,
+        "avgLowPrice": 16242528,
+        "highPriceVolume": 23,
+        "lowPriceVolume": 23
       },
       "24h": {
-        "avgHighPrice": 16311008,
-        "avgLowPrice": 15991919,
-        "highPriceVolume": 659,
-        "lowPriceVolume": 526
+        "avgHighPrice": 16309002,
+        "avgLowPrice": 16017218,
+        "highPriceVolume": 646,
+        "lowPriceVolume": 581
       }
     },
     {
@@ -4987,12 +4987,12 @@
       "highalch": 27000,
       "lowalch": 18000,
       "current": {
-        "high": 15788743,
-        "low": 15714169,
-        "highTime": 1796630783,
-        "lowTime": 1796636407,
-        "highAgeSeconds": 14490,
-        "lowAgeSeconds": 8866
+        "high": 15850000,
+        "low": 15765000,
+        "highTime": 1796684032,
+        "lowTime": 1796693554,
+        "highAgeSeconds": 10619,
+        "lowAgeSeconds": 1097
       },
       "5m": {
         "avgHighPrice": null,
@@ -5002,15 +5002,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 15760999,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 5
       },
       "24h": {
-        "avgHighPrice": 15838832,
-        "avgLowPrice": 15623525,
-        "highPriceVolume": 20,
-        "lowPriceVolume": 69
+        "avgHighPrice": 15667879,
+        "avgLowPrice": 15554238,
+        "highPriceVolume": 26,
+        "lowPriceVolume": 51
       }
     },
     {
@@ -5022,12 +5022,12 @@
       "highalch": 3,
       "lowalch": 2,
       "current": {
-        "high": 356,
-        "low": 311,
-        "highTime": 1796640491,
-        "lowTime": 1796644341,
-        "highAgeSeconds": 4782,
-        "lowAgeSeconds": 932
+        "high": 316,
+        "low": 100,
+        "highTime": 1796691444,
+        "lowTime": 1796693139,
+        "highAgeSeconds": 3207,
+        "lowAgeSeconds": 1512
       },
       "5m": {
         "avgHighPrice": null,
@@ -5036,16 +5036,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 358,
-        "avgLowPrice": null,
-        "highPriceVolume": 102,
-        "lowPriceVolume": 0
+        "avgHighPrice": 237,
+        "avgLowPrice": 100,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 18
       },
       "24h": {
-        "avgHighPrice": 330,
-        "avgLowPrice": 258,
-        "highPriceVolume": 777,
-        "lowPriceVolume": 577
+        "avgHighPrice": 336,
+        "avgLowPrice": 292,
+        "highPriceVolume": 778,
+        "lowPriceVolume": 435
       }
     },
     {
@@ -5057,30 +5057,30 @@
       "highalch": 6000,
       "lowalch": 4000,
       "current": {
-        "high": 5458,
+        "high": 6955,
         "low": 5050,
-        "highTime": 1796644224,
-        "lowTime": 1796643933,
-        "highAgeSeconds": 1049,
-        "lowAgeSeconds": 1340
+        "highTime": 1796694411,
+        "lowTime": 1796693373,
+        "highAgeSeconds": 240,
+        "lowAgeSeconds": 1278
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 6955,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 6275,
-        "avgLowPrice": 5050,
-        "highPriceVolume": 7,
-        "lowPriceVolume": 1
+        "avgHighPrice": 6793,
+        "avgLowPrice": 5583,
+        "highPriceVolume": 10,
+        "lowPriceVolume": 13
       },
       "24h": {
-        "avgHighPrice": 6540,
-        "avgLowPrice": 5184,
-        "highPriceVolume": 348,
-        "lowPriceVolume": 523
+        "avgHighPrice": 6079,
+        "avgLowPrice": 5073,
+        "highPriceVolume": 369,
+        "lowPriceVolume": 914
       }
     },
     {
@@ -5094,10 +5094,10 @@
       "current": {
         "high": 38703,
         "low": 47042,
-        "highTime": 1796610005,
+        "highTime": 1796649848,
         "lowTime": 1796591357,
-        "highAgeSeconds": 35268,
-        "lowAgeSeconds": 53916
+        "highAgeSeconds": 44803,
+        "lowAgeSeconds": 103294
       },
       "5m": {
         "avgHighPrice": null,
@@ -5112,10 +5112,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 38703,
+        "avgLowPrice": 47042,
+        "highPriceVolume": 4,
+        "lowPriceVolume": 1
       }
     },
     {
@@ -5127,12 +5127,12 @@
       "highalch": 15000,
       "lowalch": 10000,
       "current": {
-        "high": 28500,
+        "high": 29000,
         "low": 28656,
-        "highTime": 1796640409,
+        "highTime": 1796693008,
         "lowTime": 1796388591,
-        "highAgeSeconds": 4864,
-        "lowAgeSeconds": 256682
+        "highAgeSeconds": 1643,
+        "lowAgeSeconds": 306060
       },
       "5m": {
         "avgHighPrice": null,
@@ -5141,15 +5141,15 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 28500,
+        "avgHighPrice": 29000,
         "avgLowPrice": null,
-        "highPriceVolume": 3,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 28242,
+        "avgHighPrice": 28500,
         "avgLowPrice": null,
-        "highPriceVolume": 108,
+        "highPriceVolume": 88,
         "lowPriceVolume": 0
       }
     },
@@ -5162,30 +5162,30 @@
       "highalch": 7200,
       "lowalch": 4800,
       "current": {
-        "high": 7500,
-        "low": 6286,
-        "highTime": 1796644210,
-        "lowTime": 1796645004,
-        "highAgeSeconds": 1063,
-        "lowAgeSeconds": 269
+        "high": 6543,
+        "low": 6000,
+        "highTime": 1796694457,
+        "lowTime": 1796693375,
+        "highAgeSeconds": 194,
+        "lowAgeSeconds": 1276
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 6286,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 8
+        "avgHighPrice": 6543,
+        "avgLowPrice": null,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 7500,
-        "avgLowPrice": 6286,
-        "highPriceVolume": 8,
-        "lowPriceVolume": 7
+        "avgHighPrice": 6979,
+        "avgLowPrice": 6277,
+        "highPriceVolume": 16,
+        "lowPriceVolume": 15
       },
       "24h": {
-        "avgHighPrice": 7768,
-        "avgLowPrice": 6170,
-        "highPriceVolume": 466,
-        "lowPriceVolume": 463
+        "avgHighPrice": 7068,
+        "avgLowPrice": 6047,
+        "highPriceVolume": 493,
+        "lowPriceVolume": 798
       }
     },
     {
@@ -5197,12 +5197,12 @@
       "highalch": 4800,
       "lowalch": 3200,
       "current": {
-        "high": 4095,
+        "high": 5221,
         "low": 4095,
-        "highTime": 1796643657,
-        "lowTime": 1796645016,
-        "highAgeSeconds": 1616,
-        "lowAgeSeconds": 257
+        "highTime": 1796694229,
+        "lowTime": 1796694416,
+        "highAgeSeconds": 422,
+        "lowAgeSeconds": 235
       },
       "5m": {
         "avgHighPrice": null,
@@ -5211,16 +5211,16 @@
         "lowPriceVolume": 1
       },
       "1h": {
-        "avgHighPrice": 6468,
-        "avgLowPrice": 3901,
-        "highPriceVolume": 1,
-        "lowPriceVolume": 1
+        "avgHighPrice": 5221,
+        "avgLowPrice": 4096,
+        "highPriceVolume": 7,
+        "lowPriceVolume": 5
       },
       "24h": {
-        "avgHighPrice": 4907,
-        "avgLowPrice": 4013,
-        "highPriceVolume": 103,
-        "lowPriceVolume": 177
+        "avgHighPrice": 4589,
+        "avgLowPrice": 3925,
+        "highPriceVolume": 178,
+        "lowPriceVolume": 280
       }
     },
     {
@@ -5234,10 +5234,10 @@
       "current": {
         "high": 9999,
         "low": 5301,
-        "highTime": 1796631579,
-        "lowTime": 1796636314,
-        "highAgeSeconds": 13694,
-        "lowAgeSeconds": 8959
+        "highTime": 1796680151,
+        "lowTime": 1796688894,
+        "highAgeSeconds": 14500,
+        "lowAgeSeconds": 5757
       },
       "5m": {
         "avgHighPrice": null,
@@ -5247,15 +5247,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 5301,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 3
       },
       "24h": {
-        "avgHighPrice": 9368,
-        "avgLowPrice": 5476,
-        "highPriceVolume": 114,
-        "lowPriceVolume": 61
+        "avgHighPrice": 9819,
+        "avgLowPrice": 5598,
+        "highPriceVolume": 22,
+        "lowPriceVolume": 68
       }
     },
     {
@@ -5267,30 +5267,30 @@
       "highalch": 18,
       "lowalch": 12,
       "current": {
-        "high": 10125,
-        "low": 9328,
-        "highTime": 1796644509,
-        "lowTime": 1796643885,
-        "highAgeSeconds": 764,
-        "lowAgeSeconds": 1388
+        "high": 8743,
+        "low": 8500,
+        "highTime": 1796694428,
+        "lowTime": 1796694522,
+        "highAgeSeconds": 223,
+        "lowAgeSeconds": 129
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": null,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "avgHighPrice": 8742,
+        "avgLowPrice": 8500,
+        "highPriceVolume": 50,
+        "lowPriceVolume": 2
       },
       "1h": {
-        "avgHighPrice": 9966,
-        "avgLowPrice": 9328,
+        "avgHighPrice": 8743,
+        "avgLowPrice": 8500,
         "highPriceVolume": 50,
-        "lowPriceVolume": 4
+        "lowPriceVolume": 7
       },
       "24h": {
-        "avgHighPrice": 9972,
-        "avgLowPrice": 9273,
-        "highPriceVolume": 965,
-        "lowPriceVolume": 269
+        "avgHighPrice": 9920,
+        "avgLowPrice": 9218,
+        "highPriceVolume": 733,
+        "lowPriceVolume": 359
       }
     },
     {
@@ -5302,30 +5302,30 @@
       "highalch": 2,
       "lowalch": 1,
       "current": {
-        "high": 3,
-        "low": 2,
-        "highTime": 1796645213,
-        "lowTime": 1796645208,
-        "highAgeSeconds": 60,
-        "lowAgeSeconds": 65
+        "high": 2,
+        "low": 1,
+        "highTime": 1796694566,
+        "lowTime": 1796694573,
+        "highAgeSeconds": 85,
+        "lowAgeSeconds": 78
       },
       "5m": {
-        "avgHighPrice": 3,
-        "avgLowPrice": 2,
-        "highPriceVolume": 30002,
-        "lowPriceVolume": 9900
+        "avgHighPrice": 2,
+        "avgLowPrice": 1,
+        "highPriceVolume": 181421,
+        "lowPriceVolume": 238739
       },
       "1h": {
         "avgHighPrice": 2,
         "avgLowPrice": 1,
-        "highPriceVolume": 987663,
-        "lowPriceVolume": 2285650
+        "highPriceVolume": 2546015,
+        "lowPriceVolume": 801473
       },
       "24h": {
         "avgHighPrice": 2,
-        "avgLowPrice": 1,
-        "highPriceVolume": 47684470,
-        "lowPriceVolume": 18734290
+        "avgLowPrice": 2,
+        "highPriceVolume": 30693919,
+        "lowPriceVolume": 39377752
       }
     },
     {
@@ -5337,12 +5337,12 @@
       "highalch": 135,
       "lowalch": 90,
       "current": {
-        "high": 9999,
+        "high": 3000,
         "low": 2919,
-        "highTime": 1796620454,
-        "lowTime": 1796643950,
-        "highAgeSeconds": 24819,
-        "lowAgeSeconds": 1323
+        "highTime": 1796684193,
+        "lowTime": 1796691682,
+        "highAgeSeconds": 10458,
+        "lowAgeSeconds": 2969
       },
       "5m": {
         "avgHighPrice": null,
@@ -5357,10 +5357,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 8250,
-        "avgLowPrice": 3486,
+        "avgHighPrice": 11511,
+        "avgLowPrice": 3023,
         "highPriceVolume": 2,
-        "lowPriceVolume": 34
+        "lowPriceVolume": 35
       }
     },
     {
@@ -5372,30 +5372,30 @@
       "highalch": 300,
       "lowalch": 200,
       "current": {
-        "high": 4927,
+        "high": 1881,
         "low": 627,
-        "highTime": 1796644654,
-        "lowTime": 1796642255,
-        "highAgeSeconds": 619,
-        "lowAgeSeconds": 3018
+        "highTime": 1796694455,
+        "lowTime": 1796689823,
+        "highAgeSeconds": 196,
+        "lowAgeSeconds": 4828
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 1881,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 2262,
-        "avgLowPrice": null,
-        "highPriceVolume": 3,
-        "lowPriceVolume": 0
+        "avgHighPrice": 1450,
+        "avgLowPrice": 1406,
+        "highPriceVolume": 4,
+        "lowPriceVolume": 3
       },
       "24h": {
-        "avgHighPrice": 2299,
-        "avgLowPrice": 1672,
-        "highPriceVolume": 201,
-        "lowPriceVolume": 74
+        "avgHighPrice": 7433,
+        "avgLowPrice": 4196,
+        "highPriceVolume": 104,
+        "lowPriceVolume": 121
       }
     },
     {
@@ -5407,30 +5407,30 @@
       "highalch": 19,
       "lowalch": 12,
       "current": {
-        "high": 1729,
-        "low": 1495,
-        "highTime": 1796645073,
-        "lowTime": 1796642258,
-        "highAgeSeconds": 200,
-        "lowAgeSeconds": 3015
+        "high": 1409,
+        "low": 872,
+        "highTime": 1796694419,
+        "lowTime": 1796692642,
+        "highAgeSeconds": 232,
+        "lowAgeSeconds": 2009
       },
       "5m": {
-        "avgHighPrice": 1729,
+        "avgHighPrice": 1409,
         "avgLowPrice": null,
         "highPriceVolume": 1,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 1729,
+        "avgHighPrice": 1409,
         "avgLowPrice": null,
-        "highPriceVolume": 3,
+        "highPriceVolume": 4,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 1003,
-        "avgLowPrice": 872,
-        "highPriceVolume": 88,
-        "lowPriceVolume": 160
+        "avgHighPrice": 1025,
+        "avgLowPrice": 879,
+        "highPriceVolume": 356,
+        "lowPriceVolume": 82
       }
     },
     {
@@ -5442,12 +5442,12 @@
       "highalch": 3,
       "lowalch": 2,
       "current": {
-        "high": 561,
+        "high": 436,
         "low": 398,
-        "highTime": 1796645191,
-        "lowTime": 1796641693,
-        "highAgeSeconds": 82,
-        "lowAgeSeconds": 3580
+        "highTime": 1796694241,
+        "lowTime": 1796694152,
+        "highAgeSeconds": 410,
+        "lowAgeSeconds": 499
       },
       "5m": {
         "avgHighPrice": null,
@@ -5456,16 +5456,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 477,
-        "avgLowPrice": null,
-        "highPriceVolume": 21,
-        "lowPriceVolume": 0
+        "avgHighPrice": 458,
+        "avgLowPrice": 398,
+        "highPriceVolume": 17,
+        "lowPriceVolume": 23
       },
       "24h": {
-        "avgHighPrice": 508,
-        "avgLowPrice": 430,
-        "highPriceVolume": 614,
-        "lowPriceVolume": 191
+        "avgHighPrice": 1210,
+        "avgLowPrice": 525,
+        "highPriceVolume": 713,
+        "lowPriceVolume": 238
       }
     },
     {
@@ -5479,16 +5479,16 @@
       "current": {
         "high": 1505,
         "low": 1500,
-        "highTime": 1796632047,
-        "lowTime": 1796645165,
-        "highAgeSeconds": 13226,
-        "lowAgeSeconds": 108
+        "highTime": 1796652801,
+        "lowTime": 1796694355,
+        "highAgeSeconds": 41850,
+        "lowAgeSeconds": 296
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": null,
+        "avgLowPrice": 1500,
         "highPriceVolume": 0,
-        "lowPriceVolume": 0
+        "lowPriceVolume": 1
       },
       "1h": {
         "avgHighPrice": null,
@@ -5497,10 +5497,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 5000,
-        "avgLowPrice": 1500,
-        "highPriceVolume": 2,
-        "lowPriceVolume": 15
+        "avgHighPrice": 4833,
+        "avgLowPrice": 1502,
+        "highPriceVolume": 6,
+        "lowPriceVolume": 29
       }
     },
     {
@@ -5514,10 +5514,10 @@
       "current": {
         "high": 12000,
         "low": 1017,
-        "highTime": 1796632150,
-        "lowTime": 1796640564,
-        "highAgeSeconds": 13123,
-        "lowAgeSeconds": 4709
+        "highTime": 1796687936,
+        "lowTime": 1796680575,
+        "highAgeSeconds": 6715,
+        "lowAgeSeconds": 14076
       },
       "5m": {
         "avgHighPrice": null,
@@ -5526,16 +5526,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 1017,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "avgHighPrice": 12000,
+        "avgLowPrice": null,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 1117,
+        "avgHighPrice": 9378,
         "avgLowPrice": 1017,
-        "highPriceVolume": 4,
-        "lowPriceVolume": 8
+        "highPriceVolume": 7,
+        "lowPriceVolume": 15
       }
     },
     {
@@ -5550,9 +5550,9 @@
         "high": 7144,
         "low": 1018,
         "highTime": 1796590507,
-        "lowTime": 1796640530,
-        "highAgeSeconds": 54766,
-        "lowAgeSeconds": 4743
+        "lowTime": 1796690363,
+        "highAgeSeconds": 104144,
+        "lowAgeSeconds": 4288
       },
       "5m": {
         "avgHighPrice": null,
@@ -5562,15 +5562,15 @@
       },
       "1h": {
         "avgHighPrice": null,
-        "avgLowPrice": 1018,
+        "avgLowPrice": null,
         "highPriceVolume": 0,
-        "lowPriceVolume": 1
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 1079,
+        "avgHighPrice": 5169,
         "avgLowPrice": 1018,
-        "highPriceVolume": 4,
-        "lowPriceVolume": 8
+        "highPriceVolume": 8,
+        "lowPriceVolume": 11
       }
     },
     {
@@ -5582,12 +5582,12 @@
       "highalch": 1200,
       "lowalch": 800,
       "current": {
-        "high": 618,
+        "high": 1079,
         "low": 1075,
-        "highTime": 1796621762,
-        "lowTime": 1796645106,
-        "highAgeSeconds": 23511,
-        "lowAgeSeconds": 167
+        "highTime": 1796652792,
+        "lowTime": 1796681109,
+        "highAgeSeconds": 41859,
+        "lowAgeSeconds": 13542
       },
       "5m": {
         "avgHighPrice": null,
@@ -5602,10 +5602,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 978,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 11
+        "avgHighPrice": 1066,
+        "avgLowPrice": 1075,
+        "highPriceVolume": 11,
+        "lowPriceVolume": 8
       }
     },
     {
@@ -5617,30 +5617,30 @@
       "highalch": 9,
       "lowalch": 6,
       "current": {
-        "high": 140,
-        "low": 83,
-        "highTime": 1796643218,
-        "lowTime": 1796645203,
-        "highAgeSeconds": 2055,
-        "lowAgeSeconds": 70
+        "high": 83,
+        "low": 80,
+        "highTime": 1796694557,
+        "lowTime": 1796694540,
+        "highAgeSeconds": 94,
+        "lowAgeSeconds": 111
       },
       "5m": {
-        "avgHighPrice": null,
-        "avgLowPrice": 83,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 28
+        "avgHighPrice": 82,
+        "avgLowPrice": 80,
+        "highPriceVolume": 168,
+        "lowPriceVolume": 29
       },
       "1h": {
-        "avgHighPrice": 200,
-        "avgLowPrice": 91,
-        "highPriceVolume": 10,
-        "lowPriceVolume": 448
+        "avgHighPrice": 78,
+        "avgLowPrice": 85,
+        "highPriceVolume": 113,
+        "lowPriceVolume": 348
       },
       "24h": {
-        "avgHighPrice": 133,
-        "avgLowPrice": 80,
-        "highPriceVolume": 3917,
-        "lowPriceVolume": 10317
+        "avgHighPrice": 191,
+        "avgLowPrice": 226,
+        "highPriceVolume": 4947,
+        "lowPriceVolume": 12931
       }
     },
     {
@@ -5652,12 +5652,12 @@
       "highalch": 60,
       "lowalch": 40,
       "current": {
-        "high": 1163,
+        "high": 1500,
         "low": 1000,
-        "highTime": 1796624959,
-        "lowTime": 1796640193,
-        "highAgeSeconds": 20314,
-        "lowAgeSeconds": 5080
+        "highTime": 1796689493,
+        "lowTime": 1796676139,
+        "highAgeSeconds": 5158,
+        "lowAgeSeconds": 18512
       },
       "5m": {
         "avgHighPrice": null,
@@ -5666,16 +5666,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
-        "avgLowPrice": 1000,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 6
+        "avgHighPrice": 1500,
+        "avgLowPrice": null,
+        "highPriceVolume": 1,
+        "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 1163,
+        "avgHighPrice": 1160,
         "avgLowPrice": 1000,
-        "highPriceVolume": 12,
-        "lowPriceVolume": 296
+        "highPriceVolume": 57,
+        "lowPriceVolume": 311
       }
     },
     {
@@ -5687,30 +5687,30 @@
       "highalch": 300,
       "lowalch": 200,
       "current": {
-        "high": 948,
-        "low": 793,
-        "highTime": 1796645029,
-        "lowTime": 1796645213,
-        "highAgeSeconds": 244,
-        "lowAgeSeconds": 60
+        "high": 756,
+        "low": 745,
+        "highTime": 1796694166,
+        "lowTime": 1796694044,
+        "highAgeSeconds": 485,
+        "lowAgeSeconds": 607
       },
       "5m": {
-        "avgHighPrice": 948,
+        "avgHighPrice": null,
         "avgLowPrice": null,
-        "highPriceVolume": 1,
+        "highPriceVolume": 0,
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": 948,
-        "avgLowPrice": 855,
-        "highPriceVolume": 4,
+        "avgHighPrice": 754,
+        "avgLowPrice": 693,
+        "highPriceVolume": 3,
         "lowPriceVolume": 2
       },
       "24h": {
-        "avgHighPrice": 871,
-        "avgLowPrice": 656,
-        "highPriceVolume": 150,
-        "lowPriceVolume": 257
+        "avgHighPrice": 860,
+        "avgLowPrice": 696,
+        "highPriceVolume": 186,
+        "lowPriceVolume": 88
       }
     },
     {
@@ -5722,12 +5722,12 @@
       "highalch": 300,
       "lowalch": 200,
       "current": {
-        "high": 1120,
+        "high": 1122,
         "low": 1077,
-        "highTime": 1796634526,
-        "lowTime": 1796619174,
-        "highAgeSeconds": 10747,
-        "lowAgeSeconds": 26099
+        "highTime": 1796661691,
+        "lowTime": 1796680104,
+        "highAgeSeconds": 32960,
+        "lowAgeSeconds": 14547
       },
       "5m": {
         "avgHighPrice": null,
@@ -5742,10 +5742,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 1126,
-        "avgLowPrice": 750,
-        "highPriceVolume": 18,
-        "lowPriceVolume": 33
+        "avgHighPrice": 1263,
+        "avgLowPrice": 1035,
+        "highPriceVolume": 181,
+        "lowPriceVolume": 167
       }
     },
     {
@@ -5757,30 +5757,30 @@
       "highalch": 1,
       "lowalch": 1,
       "current": {
-        "high": 12198,
-        "low": 12077,
-        "highTime": 1796641165,
-        "lowTime": 1796644184,
-        "highAgeSeconds": 4108,
-        "lowAgeSeconds": 1089
+        "high": 11589,
+        "low": 8000,
+        "highTime": 1796694445,
+        "lowTime": 1796694063,
+        "highAgeSeconds": 206,
+        "lowAgeSeconds": 588
       },
       "5m": {
-        "avgHighPrice": null,
+        "avgHighPrice": 11589,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 5,
         "lowPriceVolume": 0
       },
       "1h": {
         "avgHighPrice": 12198,
-        "avgLowPrice": null,
-        "highPriceVolume": 16,
-        "lowPriceVolume": 0
+        "avgLowPrice": 9448,
+        "highPriceVolume": 3,
+        "lowPriceVolume": 36
       },
       "24h": {
-        "avgHighPrice": 12628,
-        "avgLowPrice": 11577,
-        "highPriceVolume": 90,
-        "lowPriceVolume": 376
+        "avgHighPrice": 11916,
+        "avgLowPrice": 12919,
+        "highPriceVolume": 280,
+        "lowPriceVolume": 137
       }
     },
     {
@@ -5794,10 +5794,10 @@
       "current": {
         "high": 505,
         "low": 521,
-        "highTime": 1796624262,
+        "highTime": 1796676968,
         "lowTime": 1796518430,
-        "highAgeSeconds": 21011,
-        "lowAgeSeconds": 126843
+        "highAgeSeconds": 17683,
+        "lowAgeSeconds": 176221
       },
       "5m": {
         "avgHighPrice": null,
@@ -5812,10 +5812,10 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 115,
-        "avgLowPrice": null,
-        "highPriceVolume": 25,
-        "lowPriceVolume": 0
+        "avgHighPrice": 2794,
+        "avgLowPrice": 521,
+        "highPriceVolume": 6,
+        "lowPriceVolume": 1
       }
     },
     {
@@ -5827,12 +5827,12 @@
       "highalch": 300,
       "lowalch": 200,
       "current": {
-        "high": 1000,
+        "high": 430,
         "low": 602,
-        "highTime": 1796631604,
+        "highTime": 1796676961,
         "lowTime": 1794356643,
-        "highAgeSeconds": 13669,
-        "lowAgeSeconds": 2288630
+        "highAgeSeconds": 17690,
+        "lowAgeSeconds": 2338008
       },
       "5m": {
         "avgHighPrice": null,
@@ -5847,9 +5847,9 @@
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 319,
+        "avgHighPrice": 407,
         "avgLowPrice": null,
-        "highPriceVolume": 6,
+        "highPriceVolume": 10,
         "lowPriceVolume": 0
       }
     },
@@ -5862,30 +5862,30 @@
       "highalch": 9,
       "lowalch": 6,
       "current": {
-        "high": 4250,
-        "low": 4226,
-        "highTime": 1796644788,
-        "lowTime": 1796645201,
-        "highAgeSeconds": 485,
-        "lowAgeSeconds": 72
+        "high": 4290,
+        "low": 4199,
+        "highTime": 1796694236,
+        "lowTime": 1796694591,
+        "highAgeSeconds": 415,
+        "lowAgeSeconds": 60
       },
       "5m": {
         "avgHighPrice": null,
-        "avgLowPrice": 4226,
+        "avgLowPrice": 4201,
         "highPriceVolume": 0,
-        "lowPriceVolume": 343
+        "lowPriceVolume": 10282
       },
       "1h": {
-        "avgHighPrice": 4192,
-        "avgLowPrice": 4191,
-        "highPriceVolume": 715,
-        "lowPriceVolume": 1566
+        "avgHighPrice": 4354,
+        "avgLowPrice": 4243,
+        "highPriceVolume": 1000,
+        "lowPriceVolume": 4597
       },
       "24h": {
-        "avgHighPrice": 4149,
-        "avgLowPrice": 4069,
-        "highPriceVolume": 151171,
-        "lowPriceVolume": 153292
+        "avgHighPrice": 4214,
+        "avgLowPrice": 4096,
+        "highPriceVolume": 151195,
+        "lowPriceVolume": 231248
       }
     },
     {
@@ -5897,12 +5897,12 @@
       "highalch": 4,
       "lowalch": 3,
       "current": {
-        "high": 2430,
+        "high": 2309,
         "low": 2200,
-        "highTime": 1796629252,
-        "lowTime": 1796629281,
-        "highAgeSeconds": 16021,
-        "lowAgeSeconds": 15992
+        "highTime": 1796694002,
+        "lowTime": 1796690899,
+        "highAgeSeconds": 649,
+        "lowAgeSeconds": 3752
       },
       "5m": {
         "avgHighPrice": null,
@@ -5911,16 +5911,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 2916,
         "avgLowPrice": null,
-        "highPriceVolume": 0,
+        "highPriceVolume": 2,
         "lowPriceVolume": 0
       },
       "24h": {
-        "avgHighPrice": 5025,
-        "avgLowPrice": 2349,
-        "highPriceVolume": 321,
-        "lowPriceVolume": 210
+        "avgHighPrice": 4440,
+        "avgLowPrice": 2430,
+        "highPriceVolume": 469,
+        "lowPriceVolume": 403
       }
     },
     {
@@ -5932,12 +5932,12 @@
       "highalch": 18,
       "lowalch": 12,
       "current": {
-        "high": 95,
+        "high": 109,
         "low": 84,
-        "highTime": 1796635586,
-        "lowTime": 1796644430,
-        "highAgeSeconds": 9687,
-        "lowAgeSeconds": 843
+        "highTime": 1796692367,
+        "lowTime": 1796693782,
+        "highAgeSeconds": 2284,
+        "lowAgeSeconds": 869
       },
       "5m": {
         "avgHighPrice": null,
@@ -5946,16 +5946,16 @@
         "lowPriceVolume": 0
       },
       "1h": {
-        "avgHighPrice": null,
+        "avgHighPrice": 95,
         "avgLowPrice": 84,
-        "highPriceVolume": 0,
-        "lowPriceVolume": 95
+        "highPriceVolume": 200,
+        "lowPriceVolume": 86
       },
       "24h": {
-        "avgHighPrice": 115,
-        "avgLowPrice": 84,
-        "highPriceVolume": 1683,
-        "lowPriceVolume": 1240
+        "avgHighPrice": 174,
+        "avgLowPrice": 89,
+        "highPriceVolume": 1742,
+        "lowPriceVolume": 2680
       }
     }
   ]
