@@ -1,62 +1,11 @@
 {
-  "generated_at": "2026-12-13T17:44:58.519548+00:00",
+  "generated_at": "2026-12-14T07:55:47.264569+00:00",
   "source": "https://prices.runescape.wiki/api/v2/osrs",
   "levelStart": 89,
   "xpStart": 4842295,
   "xpTarget": 13034431,
   "remainingXp": 8192136,
   "recipes": [
-    {
-      "name": "Amethyst dart tips",
-      "xpPerAction": 60,
-      "inputs": {
-        "Amethyst": 1
-      },
-      "outputs": {
-        "Amethyst dart tip": 8
-      },
-      "components": {
-        "Amethyst": {
-          "id": 21347,
-          "high": 2799,
-          "low": 2799,
-          "highTime": 1797183406,
-          "lowTime": 1797183824,
-          "buyLimit": 13000,
-          "hourlyHighVolume": 2800,
-          "hourlyLowVolume": 7763
-        },
-        "Amethyst dart tip": {
-          "id": 25853,
-          "high": 362,
-          "low": 360,
-          "highTime": 1797181932,
-          "lowTime": 1797183402,
-          "buyLimit": 11000,
-          "hourlyHighVolume": 66152,
-          "hourlyLowVolume": 29716
-        }
-      },
-      "missing": [],
-      "inputGpPerAction": 2799,
-      "outputGpPerAction": 2880,
-      "taxGpPerAction": 56,
-      "netGpPerAction": 25,
-      "netGpPerXp": 0.4167,
-      "actions89To99": 136536,
-      "projectedNetGp89To99": 3413400,
-      "projectedInputGp89To99": 382164264,
-      "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
-      "patientOrders": {
-        "inputGpPerAction": 2799,
-        "outputGpPerAction": 2896,
-        "taxGpPerAction": 56,
-        "netGpPerAction": 41,
-        "netGpPerXp": 0.6833,
-        "projectedNetGp89To99": 5597976,
-        "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
-      }
-    },
     {
       "name": "Water battlestaves",
       "xpPerAction": 100,
@@ -70,52 +19,52 @@
       "components": {
         "Battlestaff": {
           "id": 1391,
-          "high": 7734,
-          "low": 7626,
-          "highTime": 1797183837,
-          "lowTime": 1797183835,
+          "high": 7684,
+          "low": 7710,
+          "highTime": 1797234769,
+          "lowTime": 1797234833,
           "buyLimit": 11000,
-          "hourlyHighVolume": 22866,
-          "hourlyLowVolume": 48299
+          "hourlyHighVolume": 21953,
+          "hourlyLowVolume": 40002
         },
         "Water orb": {
           "id": 571,
-          "high": 887,
-          "low": 864,
-          "highTime": 1797183814,
-          "lowTime": 1797183837,
+          "high": 929,
+          "low": 917,
+          "highTime": 1797234786,
+          "lowTime": 1797234634,
           "buyLimit": 11000,
-          "hourlyHighVolume": 11381,
-          "hourlyLowVolume": 14336
+          "hourlyHighVolume": 5853,
+          "hourlyLowVolume": 8715
         },
         "Water battlestaff": {
           "id": 1395,
-          "high": 8805,
-          "low": 8769,
-          "highTime": 1797183747,
-          "lowTime": 1797183813,
+          "high": 8806,
+          "low": 8826,
+          "highTime": 1797234703,
+          "lowTime": 1797234716,
           "buyLimit": 18000,
-          "hourlyHighVolume": 7473,
-          "hourlyLowVolume": 3604
+          "hourlyHighVolume": 14856,
+          "hourlyLowVolume": 6098
         }
       },
       "missing": [],
-      "inputGpPerAction": 8621,
-      "outputGpPerAction": 8769,
-      "taxGpPerAction": 175,
-      "netGpPerAction": -27,
-      "netGpPerXp": -0.27,
+      "inputGpPerAction": 8613,
+      "outputGpPerAction": 8826,
+      "taxGpPerAction": 176,
+      "netGpPerAction": 37,
+      "netGpPerXp": 0.37,
       "actions89To99": 81922,
-      "projectedNetGp89To99": -2211894,
-      "projectedInputGp89To99": 706249562,
+      "projectedNetGp89To99": 3031114,
+      "projectedInputGp89To99": 705594186,
       "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
       "patientOrders": {
-        "inputGpPerAction": 8490,
-        "outputGpPerAction": 8805,
+        "inputGpPerAction": 8627,
+        "outputGpPerAction": 8806,
         "taxGpPerAction": 176,
-        "netGpPerAction": 139,
-        "netGpPerXp": 1.39,
-        "projectedNetGp89To99": 11387158,
+        "netGpPerAction": 3,
+        "netGpPerXp": 0.03,
+        "projectedNetGp89To99": 245766,
         "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
       }
     },
@@ -132,52 +81,103 @@
       "components": {
         "Earth battlestaff": {
           "id": 1399,
-          "high": 8830,
-          "low": 8796,
-          "highTime": 1797183639,
-          "lowTime": 1797183820,
+          "high": 8809,
+          "low": 8762,
+          "highTime": 1797233605,
+          "lowTime": 1797234561,
           "buyLimit": 18000,
-          "hourlyHighVolume": 8898,
-          "hourlyLowVolume": 11488
+          "hourlyHighVolume": 27248,
+          "hourlyLowVolume": 10352
         },
         "Battlestaff": {
           "id": 1391,
-          "high": 7734,
-          "low": 7626,
-          "highTime": 1797183837,
-          "lowTime": 1797183835,
+          "high": 7684,
+          "low": 7710,
+          "highTime": 1797234769,
+          "lowTime": 1797234833,
           "buyLimit": 11000,
-          "hourlyHighVolume": 22866,
-          "hourlyLowVolume": 48299
+          "hourlyHighVolume": 21953,
+          "hourlyLowVolume": 40002
         },
         "Earth orb": {
           "id": 575,
-          "high": 944,
-          "low": 920,
-          "highTime": 1797183783,
-          "lowTime": 1797183766,
+          "high": 933,
+          "low": 910,
+          "highTime": 1797234781,
+          "lowTime": 1797234789,
           "buyLimit": 11000,
-          "hourlyHighVolume": 24997,
-          "hourlyLowVolume": 31489
+          "hourlyHighVolume": 16272,
+          "hourlyLowVolume": 29561
         }
       },
       "missing": [],
-      "inputGpPerAction": 8678,
-      "outputGpPerAction": 8796,
+      "inputGpPerAction": 8617,
+      "outputGpPerAction": 8762,
       "taxGpPerAction": 175,
-      "netGpPerAction": -57,
-      "netGpPerXp": -0.5067,
+      "netGpPerAction": -30,
+      "netGpPerXp": -0.2667,
       "actions89To99": 72819,
-      "projectedNetGp89To99": -4150683,
-      "projectedInputGp89To99": 631923282,
+      "projectedNetGp89To99": -2184570,
+      "projectedInputGp89To99": 627481323,
       "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
       "patientOrders": {
-        "inputGpPerAction": 8546,
-        "outputGpPerAction": 8830,
+        "inputGpPerAction": 8620,
+        "outputGpPerAction": 8809,
         "taxGpPerAction": 176,
-        "netGpPerAction": 108,
-        "netGpPerXp": 0.96,
-        "projectedNetGp89To99": 7864452,
+        "netGpPerAction": 13,
+        "netGpPerXp": 0.1156,
+        "projectedNetGp89To99": 946647,
+        "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
+      }
+    },
+    {
+      "name": "Amethyst dart tips",
+      "xpPerAction": 60,
+      "inputs": {
+        "Amethyst": 1
+      },
+      "outputs": {
+        "Amethyst dart tip": 8
+      },
+      "components": {
+        "Amethyst": {
+          "id": 21347,
+          "high": 2835,
+          "low": 2776,
+          "highTime": 1797233340,
+          "lowTime": 1797233473,
+          "buyLimit": 13000,
+          "hourlyHighVolume": 7522,
+          "hourlyLowVolume": 5501
+        },
+        "Amethyst dart tip": {
+          "id": 25853,
+          "high": 365,
+          "low": 356,
+          "highTime": 1797234520,
+          "lowTime": 1797232411,
+          "buyLimit": 11000,
+          "hourlyHighVolume": 132844,
+          "hourlyLowVolume": 226520
+        }
+      },
+      "missing": [],
+      "inputGpPerAction": 2835,
+      "outputGpPerAction": 2848,
+      "taxGpPerAction": 56,
+      "netGpPerAction": -43,
+      "netGpPerXp": -0.7167,
+      "actions89To99": 136536,
+      "projectedNetGp89To99": -5871048,
+      "projectedInputGp89To99": 387079560,
+      "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
+      "patientOrders": {
+        "inputGpPerAction": 2776,
+        "outputGpPerAction": 2920,
+        "taxGpPerAction": 56,
+        "netGpPerAction": 88,
+        "netGpPerXp": 1.4667,
+        "projectedNetGp89To99": 12015168,
         "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
       }
     },
@@ -191,44 +191,106 @@
         "Amethyst arrowtips": 15
       },
       "components": {
-        "Amethyst arrowtips": {
-          "id": 21350,
-          "high": 184,
-          "low": 182,
-          "highTime": 1797183731,
-          "lowTime": 1797183186,
-          "buyLimit": 10000,
-          "hourlyHighVolume": 366437,
-          "hourlyLowVolume": 175986
-        },
         "Amethyst": {
           "id": 21347,
-          "high": 2799,
-          "low": 2799,
-          "highTime": 1797183406,
-          "lowTime": 1797183824,
+          "high": 2835,
+          "low": 2776,
+          "highTime": 1797233340,
+          "lowTime": 1797233473,
           "buyLimit": 13000,
-          "hourlyHighVolume": 2800,
-          "hourlyLowVolume": 7763
+          "hourlyHighVolume": 7522,
+          "hourlyLowVolume": 5501
+        },
+        "Amethyst arrowtips": {
+          "id": 21350,
+          "high": 189,
+          "low": 184,
+          "highTime": 1797234674,
+          "lowTime": 1797233380,
+          "buyLimit": 10000,
+          "hourlyHighVolume": 110505,
+          "hourlyLowVolume": 82345
         }
       },
       "missing": [],
-      "inputGpPerAction": 2799,
-      "outputGpPerAction": 2730,
+      "inputGpPerAction": 2835,
+      "outputGpPerAction": 2760,
       "taxGpPerAction": 45,
-      "netGpPerAction": -114,
-      "netGpPerXp": -1.9,
+      "netGpPerAction": -120,
+      "netGpPerXp": -2.0,
       "actions89To99": 136536,
-      "projectedNetGp89To99": -15565104,
-      "projectedInputGp89To99": 382164264,
+      "projectedNetGp89To99": -16384320,
+      "projectedInputGp89To99": 387079560,
       "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
       "patientOrders": {
-        "inputGpPerAction": 2799,
-        "outputGpPerAction": 2760,
+        "inputGpPerAction": 2776,
+        "outputGpPerAction": 2835,
         "taxGpPerAction": 45,
-        "netGpPerAction": -84,
-        "netGpPerXp": -1.4,
-        "projectedNetGp89To99": -11469024,
+        "netGpPerAction": 14,
+        "netGpPerXp": 0.2333,
+        "projectedNetGp89To99": 1911504,
+        "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
+      }
+    },
+    {
+      "name": "Fire battlestaves",
+      "xpPerAction": 125,
+      "inputs": {
+        "Battlestaff": 1,
+        "Fire orb": 1
+      },
+      "outputs": {
+        "Fire battlestaff": 1
+      },
+      "components": {
+        "Fire battlestaff": {
+          "id": 1393,
+          "high": 8790,
+          "low": 8732,
+          "highTime": 1797234596,
+          "lowTime": 1797234643,
+          "buyLimit": 18000,
+          "hourlyHighVolume": 321,
+          "hourlyLowVolume": 968
+        },
+        "Battlestaff": {
+          "id": 1391,
+          "high": 7684,
+          "low": 7710,
+          "highTime": 1797234769,
+          "lowTime": 1797234833,
+          "buyLimit": 11000,
+          "hourlyHighVolume": 21953,
+          "hourlyLowVolume": 40002
+        },
+        "Fire orb": {
+          "id": 569,
+          "high": 1653,
+          "low": 1586,
+          "highTime": 1797232941,
+          "lowTime": 1797234707,
+          "buyLimit": 11000,
+          "hourlyHighVolume": 1137,
+          "hourlyLowVolume": 2796
+        }
+      },
+      "missing": [],
+      "inputGpPerAction": 9337,
+      "outputGpPerAction": 8732,
+      "taxGpPerAction": 174,
+      "netGpPerAction": -779,
+      "netGpPerXp": -6.232,
+      "actions89To99": 65538,
+      "projectedNetGp89To99": -51054102,
+      "projectedInputGp89To99": 611928306,
+      "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
+      "patientOrders": {
+        "inputGpPerAction": 9296,
+        "outputGpPerAction": 8790,
+        "taxGpPerAction": 175,
+        "netGpPerAction": -681,
+        "netGpPerXp": -5.448,
+        "projectedNetGp89To99": -44631378,
         "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
       }
     },
@@ -242,44 +304,44 @@
         "Green d'hide body": 1
       },
       "components": {
-        "Green dragon leather": {
-          "id": 1745,
-          "high": 1712,
-          "low": 1703,
-          "highTime": 1797183824,
-          "lowTime": 1797183794,
-          "buyLimit": 13000,
-          "hourlyHighVolume": 21537,
-          "hourlyLowVolume": 982
-        },
         "Green d'hide body": {
           "id": 1135,
-          "high": 4303,
-          "low": 4300,
-          "highTime": 1797183787,
-          "lowTime": 1797183838,
+          "high": 4075,
+          "low": 4000,
+          "highTime": 1797234546,
+          "lowTime": 1797234683,
           "buyLimit": 125,
-          "hourlyHighVolume": 2073,
-          "hourlyLowVolume": 256
+          "hourlyHighVolume": 4903,
+          "hourlyLowVolume": 5669
+        },
+        "Green dragon leather": {
+          "id": 1745,
+          "high": 1738,
+          "low": 1700,
+          "highTime": 1797234648,
+          "lowTime": 1797233827,
+          "buyLimit": 13000,
+          "hourlyHighVolume": 10732,
+          "hourlyLowVolume": 1960
         }
       },
       "missing": [],
-      "inputGpPerAction": 5136,
-      "outputGpPerAction": 4300,
-      "taxGpPerAction": 86,
-      "netGpPerAction": -922,
-      "netGpPerXp": -4.957,
+      "inputGpPerAction": 5214,
+      "outputGpPerAction": 4000,
+      "taxGpPerAction": 80,
+      "netGpPerAction": -1294,
+      "netGpPerXp": -6.957,
       "actions89To99": 44044,
-      "projectedNetGp89To99": -40608568,
-      "projectedInputGp89To99": 226209984,
+      "projectedNetGp89To99": -56992936,
+      "projectedInputGp89To99": 229645416,
       "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
       "patientOrders": {
-        "inputGpPerAction": 5109,
-        "outputGpPerAction": 4303,
-        "taxGpPerAction": 86,
-        "netGpPerAction": -892,
-        "netGpPerXp": -4.7957,
-        "projectedNetGp89To99": -39287248,
+        "inputGpPerAction": 5100,
+        "outputGpPerAction": 4075,
+        "taxGpPerAction": 81,
+        "netGpPerAction": -1106,
+        "netGpPerXp": -5.9462,
+        "projectedNetGp89To99": -48712664,
         "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
       }
     },
@@ -295,42 +357,42 @@
       "components": {
         "Blue dragon leather": {
           "id": 2505,
-          "high": 1996,
-          "low": 1941,
-          "highTime": 1797183632,
-          "lowTime": 1797183637,
+          "high": 2064,
+          "low": 2050,
+          "highTime": 1797234492,
+          "lowTime": 1797234345,
           "buyLimit": 13000,
-          "hourlyHighVolume": 17043,
-          "hourlyLowVolume": 7881
+          "hourlyHighVolume": 8,
+          "hourlyLowVolume": 16832
         },
         "Blue d'hide body": {
           "id": 2499,
-          "high": 4922,
-          "low": 4900,
-          "highTime": 1797183823,
-          "lowTime": 1797183752,
+          "high": 4821,
+          "low": 4800,
+          "highTime": 1797234828,
+          "lowTime": 1797234659,
           "buyLimit": 125,
-          "hourlyHighVolume": 4089,
-          "hourlyLowVolume": 680
+          "hourlyHighVolume": 8286,
+          "hourlyLowVolume": 3235
         }
       },
       "missing": [],
-      "inputGpPerAction": 5988,
-      "outputGpPerAction": 4900,
-      "taxGpPerAction": 98,
-      "netGpPerAction": -1186,
-      "netGpPerXp": -5.6476,
+      "inputGpPerAction": 6192,
+      "outputGpPerAction": 4800,
+      "taxGpPerAction": 96,
+      "netGpPerAction": -1488,
+      "netGpPerXp": -7.0857,
       "actions89To99": 39011,
-      "projectedNetGp89To99": -46267046,
-      "projectedInputGp89To99": 233597868,
+      "projectedNetGp89To99": -58048368,
+      "projectedInputGp89To99": 241556112,
       "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
       "patientOrders": {
-        "inputGpPerAction": 5823,
-        "outputGpPerAction": 4922,
-        "taxGpPerAction": 98,
-        "netGpPerAction": -999,
-        "netGpPerXp": -4.7571,
-        "projectedNetGp89To99": -38971989,
+        "inputGpPerAction": 6150,
+        "outputGpPerAction": 4821,
+        "taxGpPerAction": 96,
+        "netGpPerAction": -1425,
+        "netGpPerXp": -6.7857,
+        "projectedNetGp89To99": -55590675,
         "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
       }
     },
@@ -345,116 +407,54 @@
         "Air battlestaff": 1
       },
       "components": {
-        "Air battlestaff": {
-          "id": 1397,
-          "high": 8950,
-          "low": 8822,
-          "highTime": 1797183523,
-          "lowTime": 1797183788,
-          "buyLimit": 18000,
-          "hourlyHighVolume": 59337,
-          "hourlyLowVolume": 13225
-        },
-        "Battlestaff": {
-          "id": 1391,
-          "high": 7734,
-          "low": 7626,
-          "highTime": 1797183837,
-          "lowTime": 1797183835,
-          "buyLimit": 11000,
-          "hourlyHighVolume": 22866,
-          "hourlyLowVolume": 48299
-        },
         "Air orb": {
           "id": 573,
-          "high": 1912,
-          "low": 1880,
-          "highTime": 1797183776,
-          "lowTime": 1797183774,
+          "high": 1948,
+          "low": 1916,
+          "highTime": 1797234826,
+          "lowTime": 1797234580,
           "buyLimit": 11000,
-          "hourlyHighVolume": 6639,
-          "hourlyLowVolume": 5045
-        }
-      },
-      "missing": [],
-      "inputGpPerAction": 9646,
-      "outputGpPerAction": 8822,
-      "taxGpPerAction": 176,
-      "netGpPerAction": -1000,
-      "netGpPerXp": -7.2727,
-      "actions89To99": 59580,
-      "projectedNetGp89To99": -59580000,
-      "projectedInputGp89To99": 574708680,
-      "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
-      "patientOrders": {
-        "inputGpPerAction": 9506,
-        "outputGpPerAction": 8950,
-        "taxGpPerAction": 179,
-        "netGpPerAction": -735,
-        "netGpPerXp": -5.3455,
-        "projectedNetGp89To99": -43791300,
-        "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
-      }
-    },
-    {
-      "name": "Fire battlestaves",
-      "xpPerAction": 125,
-      "inputs": {
-        "Battlestaff": 1,
-        "Fire orb": 1
-      },
-      "outputs": {
-        "Fire battlestaff": 1
-      },
-      "components": {
+          "hourlyHighVolume": 9029,
+          "hourlyLowVolume": 5253
+        },
         "Battlestaff": {
           "id": 1391,
-          "high": 7734,
-          "low": 7626,
-          "highTime": 1797183837,
-          "lowTime": 1797183835,
+          "high": 7684,
+          "low": 7710,
+          "highTime": 1797234769,
+          "lowTime": 1797234833,
           "buyLimit": 11000,
-          "hourlyHighVolume": 22866,
-          "hourlyLowVolume": 48299
+          "hourlyHighVolume": 21953,
+          "hourlyLowVolume": 40002
         },
-        "Fire orb": {
-          "id": 569,
-          "high": 1725,
-          "low": 1659,
-          "highTime": 1797183643,
-          "lowTime": 1797183838,
-          "buyLimit": 11000,
-          "hourlyHighVolume": 1486,
-          "hourlyLowVolume": 3139
-        },
-        "Fire battlestaff": {
-          "id": 1393,
-          "high": 8854,
-          "low": 8704,
-          "highTime": 1797183648,
-          "lowTime": 1797183836,
+        "Air battlestaff": {
+          "id": 1397,
+          "high": 8830,
+          "low": 8800,
+          "highTime": 1797234492,
+          "lowTime": 1797234817,
           "buyLimit": 18000,
-          "hourlyHighVolume": 493,
-          "hourlyLowVolume": 13755
+          "hourlyHighVolume": 13306,
+          "hourlyLowVolume": 8626
         }
       },
       "missing": [],
-      "inputGpPerAction": 9459,
-      "outputGpPerAction": 8704,
-      "taxGpPerAction": 174,
-      "netGpPerAction": -929,
-      "netGpPerXp": -7.432,
-      "actions89To99": 65538,
-      "projectedNetGp89To99": -60884802,
-      "projectedInputGp89To99": 619923942,
+      "inputGpPerAction": 9632,
+      "outputGpPerAction": 8800,
+      "taxGpPerAction": 176,
+      "netGpPerAction": -1008,
+      "netGpPerXp": -7.3309,
+      "actions89To99": 59580,
+      "projectedNetGp89To99": -60056640,
+      "projectedInputGp89To99": 573874560,
       "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
       "patientOrders": {
-        "inputGpPerAction": 9285,
-        "outputGpPerAction": 8854,
-        "taxGpPerAction": 177,
-        "netGpPerAction": -608,
-        "netGpPerXp": -4.864,
-        "projectedNetGp89To99": -39847104,
+        "inputGpPerAction": 9626,
+        "outputGpPerAction": 8830,
+        "taxGpPerAction": 176,
+        "netGpPerAction": -972,
+        "netGpPerXp": -7.0691,
+        "projectedNetGp89To99": -57911760,
         "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
       }
     },
@@ -470,42 +470,42 @@
       "components": {
         "Red dragon leather": {
           "id": 2507,
-          "high": 2531,
-          "low": 2492,
-          "highTime": 1797182687,
-          "lowTime": 1797183824,
+          "high": 2510,
+          "low": 2500,
+          "highTime": 1797234802,
+          "lowTime": 1797233944,
           "buyLimit": 11000,
-          "hourlyHighVolume": 14751,
-          "hourlyLowVolume": 23747
+          "hourlyHighVolume": 7501,
+          "hourlyLowVolume": 2198
         },
         "Red d'hide body": {
           "id": 2501,
-          "high": 5800,
-          "low": 5750,
-          "highTime": 1797183817,
-          "lowTime": 1797183785,
+          "high": 5645,
+          "low": 5530,
+          "highTime": 1797234805,
+          "lowTime": 1797234566,
           "buyLimit": 70,
-          "hourlyHighVolume": 3161,
-          "hourlyLowVolume": 5878
+          "hourlyHighVolume": 9516,
+          "hourlyLowVolume": 1070
         }
       },
       "missing": [],
-      "inputGpPerAction": 7593,
-      "outputGpPerAction": 5750,
-      "taxGpPerAction": 115,
-      "netGpPerAction": -1958,
-      "netGpPerXp": -8.3675,
+      "inputGpPerAction": 7530,
+      "outputGpPerAction": 5530,
+      "taxGpPerAction": 110,
+      "netGpPerAction": -2110,
+      "netGpPerXp": -9.0171,
       "actions89To99": 35010,
-      "projectedNetGp89To99": -68549580,
-      "projectedInputGp89To99": 265830930,
+      "projectedNetGp89To99": -73871100,
+      "projectedInputGp89To99": 263625300,
       "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
       "patientOrders": {
-        "inputGpPerAction": 7476,
-        "outputGpPerAction": 5800,
-        "taxGpPerAction": 116,
-        "netGpPerAction": -1792,
-        "netGpPerXp": -7.6581,
-        "projectedNetGp89To99": -62737920,
+        "inputGpPerAction": 7500,
+        "outputGpPerAction": 5645,
+        "taxGpPerAction": 112,
+        "netGpPerAction": -1967,
+        "netGpPerXp": -8.406,
+        "projectedNetGp89To99": -68864670,
         "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
       }
     },
@@ -519,44 +519,44 @@
         "Black d'hide body": 1
       },
       "components": {
-        "Black dragon leather": {
-          "id": 2509,
-          "high": 3948,
-          "low": 3900,
-          "highTime": 1797183790,
-          "lowTime": 1797183809,
-          "buyLimit": 11000,
-          "hourlyHighVolume": 43118,
-          "hourlyLowVolume": 15
-        },
         "Black d'hide body": {
           "id": 2503,
-          "high": 7373,
-          "low": 7301,
-          "highTime": 1797183838,
-          "lowTime": 1797183829,
+          "high": 7396,
+          "low": 7350,
+          "highTime": 1797234773,
+          "lowTime": 1797234822,
           "buyLimit": 70,
-          "hourlyHighVolume": 2999,
-          "hourlyLowVolume": 676
+          "hourlyHighVolume": 3353,
+          "hourlyLowVolume": 5250
+        },
+        "Black dragon leather": {
+          "id": 2509,
+          "high": 3892,
+          "low": 3849,
+          "highTime": 1797233863,
+          "lowTime": 1797234079,
+          "buyLimit": 11000,
+          "hourlyHighVolume": 1972,
+          "hourlyLowVolume": 11799
         }
       },
       "missing": [],
-      "inputGpPerAction": 11844,
-      "outputGpPerAction": 7301,
-      "taxGpPerAction": 146,
-      "netGpPerAction": -4689,
-      "netGpPerXp": -18.1744,
+      "inputGpPerAction": 11676,
+      "outputGpPerAction": 7350,
+      "taxGpPerAction": 147,
+      "netGpPerAction": -4473,
+      "netGpPerXp": -17.3372,
       "actions89To99": 31753,
-      "projectedNetGp89To99": -148889817,
-      "projectedInputGp89To99": 376082532,
+      "projectedNetGp89To99": -142031169,
+      "projectedInputGp89To99": 370748028,
       "pricingMode": "instant-buy inputs / instant-sell outputs; not guaranteed fills",
       "patientOrders": {
-        "inputGpPerAction": 11700,
-        "outputGpPerAction": 7373,
+        "inputGpPerAction": 11547,
+        "outputGpPerAction": 7396,
         "taxGpPerAction": 147,
-        "netGpPerAction": -4474,
-        "netGpPerXp": -17.3411,
-        "projectedNetGp89To99": -142062922,
+        "netGpPerAction": -4298,
+        "netGpPerXp": -16.6589,
+        "projectedNetGp89To99": -136474394,
         "pricingMode": "buy inputs at observed low / sell outputs at observed high; hypothetical limit-order fills"
       }
     }
